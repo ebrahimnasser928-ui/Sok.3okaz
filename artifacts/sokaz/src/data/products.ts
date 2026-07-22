@@ -2278,6 +2278,7 @@ const PINNED_IMAGES: Record<string, string> = {
   gr2:  '/sinai-honey.jpg',         // Uploaded: Authentic Sinai Honey 1kg — glass jar with wooden dipper & daisies
   gr6:  '/ceylon-red-tea.jpg',        // Uploaded: Premium Ceylon Red Tea — loose leaf black tea with rose petals
   gr8:  '/parmigiano-reggiano.jpg',  // Uploaded: Parmigiano-Reggiano 500g — white cheese wheel sliced on plate
+  gr7:  '/iranian-saffron.webp',    // Uploaded: Authentic Iranian Saffron 5g — Negin threads in silver bowl
 };
 
 export const products: Product[] = _raw.map((p) => ({
