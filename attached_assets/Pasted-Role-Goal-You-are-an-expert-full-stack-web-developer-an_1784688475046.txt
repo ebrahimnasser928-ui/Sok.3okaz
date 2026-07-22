@@ -1,0 +1,97 @@
+Role & Goal:
+You are an expert full-stack web developer and UI/UX designer. Build a dynamic, modern, and high-performance Amazon-style E-Commerce website named سوق عكاز (sok 3okaz).
+
+Splash Screen & Branding (CRITICAL REQUIREMENT):
+
+Intro Splash Screen:
+
+Full-screen animated intro overlay (Splash Screen) covering the entire page upon load.
+
+Alignment: All text must be perfectly centered both horizontally and vertically.
+
+Content: Large dynamic text showing "سوق عكاز يرحب بكم" with "Welcome to sok 3okaz" underneath it.
+
+Duration & Animation: Automatically fades out smoothly after 30 seconds (or if clicked/skipped) to reveal the main store layout.
+
+Top-Right Fixed Header Branding:
+
+Fixed at the top-right corner: Sleek modern typography logo showing سوق عكاز with sok 3okaz underneath.
+
+Navbar & Conditional Sub-Category Routing:
+
+Top-left interactive 3-bar hamburger icon (☰) opening a slide-out drawer listing all main categories.
+
+Categories & Sub-Categories List:
+
+Technology devices (Smartphones, Headphones, Smartwatches)
+
+Women arena (Makeup, Bags)
+
+Watches (Rolex, Patek Philippe, Casio)
+
+servant (Male servants, Female servants)
+
+Antiques (Direct products catalog)
+
+Clothes (Direct products catalog)
+
+Grocery (Direct products catalog)
+
+Wine (Direct products catalog)
+
+servants tools (Direct products catalog)
+
+Routing: Main categories with sub-categories navigate to a dedicated sub-category landing page displaying interactive sub-category cards. Categories without sub-categories directly open the product grid.
+
+Product Images & Detailed View (Amazon-Style):
+
+Auto Image Generation: All products must include high-quality placeholder images generated automatically (via Unsplash e-commerce URLs) matching their specific category.
+
+Product Detail Modal/Page: Clicking any product opens a detailed Amazon-style view featuring high-res images, product specs, interactive "Add to Cart", and "Buy Now" buttons.
+
+Dynamic Price & Math Calculations (CRITICAL REQUIREMENT):
+
+Real-Time Automated Math: The app must dynamically calculate:
+
+Item Price × Quantity = Subtotal (updated live when incrementing/decrementing items).
+
+Applicable discounts/coupons subtracted dynamically.
+
+Shipping/Delivery fee added to the subtotal.
+
+Grand Total = Subtotal + Shipping Fee - Discounts.
+
+All math calculations must update instantly in the Cart, Checkout Modal, and Final Receipt without page reloads.
+
+Checkout & Payment Flow (Amazon-Style):
+
+Clicking "Buy Now" or checking out from the cart triggers an interactive Checkout Workflow:
+
+Payment Method Selection: User selects between "Cash on Delivery" (الدفع عند الاستلام) or "Credit Card" (بطاقة ائتمان).
+
+If Credit Card: Displays interactive card input fields (Card Number, Expiry, CVV).
+
+If Cash on Delivery: Directly proceeds to order summary.
+
+Interactive Order Confirmation Modal:
+
+Displays the final automated Grand Total Calculation (including delivery).
+
+Features an Interactive Delivery Map Simulation showing shipping route/destination.
+
+Includes "Approve / Confirm Order" (موافق) and "Cancel / Ignore Order" (تجاهل) buttons.
+
+Clicking Confirm Order displays a successful order confirmation toast/screen with estimated delivery time.
+
+Design System & Aesthetics:
+
+Color Palette: Emerald Green and Clean White, with soft gray/dark accents.
+
+Motion: Framer Motion animations for page transitions, drawers, modals, and toasts.
+
+Tech Stack Preferences:
+
+React with Tailwind CSS, Lucide Icons, and Framer Motion for smooth animations.
+
+Execution Plan:
+Build the centered 30-second splash screen, top-right branding ("sok 3okaz"), top-left category menu with sub-categories (including Male & Female under servant), dynamic product catalog with auto images, automated real-time price math, and the complete Amazon-style checkout flow with payment options and delivery map confirmation. Show a working preview once ready!
