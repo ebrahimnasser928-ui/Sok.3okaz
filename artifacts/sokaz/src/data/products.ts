@@ -2269,6 +2269,7 @@ const PINNED_IMAGES: Record<string, string> = {
   cs9:  '/casio-wave-ceptor.jpg',    // Uploaded: Casio Wave Ceptor WVA — black digital illuminator 10yr battery
   cs6:  '/casio-oceanus.jpg',       // Uploaded: Casio Oceanus OCW-S6000 — black diver bezel rubber strap WR200M
   cs10: '/casio-mtp-v005.jpg',     // Uploaded: Casio MTP-V005 — vintage 90s LAQ-2000L ana-digi steel bracelet
+  bg3:  '/gucci-gg-marmont.jpg',  // Uploaded: Gucci GG Marmont — navy croc-embossed patent leather tote
 };
 
 export const products: Product[] = _raw.map((p) => ({
