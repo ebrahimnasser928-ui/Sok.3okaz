@@ -2280,6 +2280,7 @@ const PINNED_IMAGES: Record<string, string> = {
   gr8:  '/parmigiano-reggiano.jpg',  // Uploaded: Parmigiano-Reggiano 500g — white cheese wheel sliced on plate
   gr7:  '/iranian-saffron.webp',    // Uploaded: Authentic Iranian Saffron 5g — Negin threads in silver bowl
   gr3:  '/greek-olive-oil.jpg',    // Uploaded: Greek Extra Virgin Olive Oil — glass carafe with olives & branch
+  gr9:  '/mixed-nuts.webp',       // Uploaded: Premium Mixed Nuts 1kg — almonds, cashews & raisins in wood bowl
 };
 
 export const products: Product[] = _raw.map((p) => ({
