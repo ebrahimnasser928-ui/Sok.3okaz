@@ -2279,6 +2279,7 @@ const PINNED_IMAGES: Record<string, string> = {
   gr6:  '/ceylon-red-tea.jpg',        // Uploaded: Premium Ceylon Red Tea — loose leaf black tea with rose petals
   gr8:  '/parmigiano-reggiano.jpg',  // Uploaded: Parmigiano-Reggiano 500g — white cheese wheel sliced on plate
   gr7:  '/iranian-saffron.webp',    // Uploaded: Authentic Iranian Saffron 5g — Negin threads in silver bowl
+  gr3:  '/greek-olive-oil.jpg',    // Uploaded: Greek Extra Virgin Olive Oil — glass carafe with olives & branch
 };
 
 export const products: Product[] = _raw.map((p) => ({
