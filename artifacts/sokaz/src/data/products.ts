@@ -2250,7 +2250,8 @@ const _raw: Product[] = [
 const PINNED_IMAGES: Record<string, string> = {
   an1: '/antique-vase.jpg',   // Uploaded: Elegance Reimagined — painted ceramic vase
   an2: '/persian-rug.webp',    // Uploaded: Antique Persian Rug — dark medallion pattern
-  an3: '/arabian-dagger.jpg', // Uploaded: Jeweled Arabian Dagger — khanjar with sheath
+  an3: '/arabian-dagger.jpg',   // Uploaded: Jeweled Arabian Dagger — khanjar with sheath
+  an9: '/italian-majolica.jpg', // Uploaded: Italian Majolica Ceramic — floral painted vase
 };
 
 export const products: Product[] = _raw.map((p) => ({
