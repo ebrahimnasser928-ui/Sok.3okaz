@@ -232,6 +232,12 @@ export function buildProductImageUrl(
     return `${BASE}${CATEGORY_FALLBACKS[catKey]}${Q}${sig}`;
   }
 
-  // Universal last-resort — generic product flat-lay
-  return `${BASE}photo-1526170375885-4d8ecf77b99f${Q}${sig}`;
+  // Universal last-resort — inline SVG skeleton, never a Polaroid camera
+  return (
+    "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E" +
+    "%3Crect width='600' height='600' fill='%23f3f4f6'/%3E" +
+    "%3Crect x='210' y='210' width='180' height='200' rx='14' fill='%23e5e7eb'/%3E" +
+    "%3Cpath d='M265 210 Q265 172 300 172 Q335 172 335 210' fill='none' stroke='%23d1d5db' stroke-width='16' stroke-linecap='round'/%3E" +
+    "%3C/svg%3E"
+  );
 }

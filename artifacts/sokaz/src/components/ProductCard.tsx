@@ -5,7 +5,7 @@ import { formatCurrency } from '../lib/utils';
 import { useCart } from '../context/CartContext';
 import { useState, useCallback } from 'react';
 import { ProductModal } from './ProductModal';
-import { getFallbackImage } from '../lib/imageFallbacks';
+import { getFallbackImage, SVG_PLACEHOLDER } from '../lib/imageFallbacks';
 
 interface ProductCardProps {
   product: Product;
@@ -15,14 +15,19 @@ export function ProductCard({ product }: ProductCardProps) {
   const { addItem } = useCart();
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [imgSrc, setImgSrc] = useState(product.image);
-  const [fallbackUsed, setFallbackUsed] = useState(false);
+  // 0 = primary, 1 = category fallback, 2 = SVG skeleton (never fails)
+  const [fallbackLevel, setFallbackLevel] = useState(0);
 
   const handleImgError = useCallback(() => {
-    if (!fallbackUsed) {
-      setFallbackUsed(true);
+    if (fallbackLevel === 0) {
+      setFallbackLevel(1);
       setImgSrc(getFallbackImage(product.subcategoryId, product.categoryId));
+    } else if (fallbackLevel === 1) {
+      setFallbackLevel(2);
+      setImgSrc(SVG_PLACEHOLDER);
     }
-  }, [fallbackUsed, product.subcategoryId, product.categoryId]);
+    // level 2 is an inline data URI — it can never fail; no further action needed
+  }, [fallbackLevel, product.subcategoryId, product.categoryId]);
 
   const handleAddToCart = (e: React.MouseEvent) => {
     e.stopPropagation();
