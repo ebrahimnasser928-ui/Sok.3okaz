@@ -2254,7 +2254,8 @@ const PINNED_IMAGES: Record<string, string> = {
   an9:  '/italian-majolica.jpg',  // Uploaded: Italian Majolica Ceramic — floral painted vase
   cl10: '/moroccan-kaftan.webp',  // Uploaded: Luxury Moroccan Kaftan — velvet with gold embroidery
   cl8:  '/versace-sweater.jpg',        // Uploaded: Versace Wool Sweater — green v-neck long sleeve top
-  pp5:  '/patek-grand-complication.jpg', // Uploaded: Patek Philippe Grand Complication — rose gold Nautilus
+  pp5:  '/patek-grand-complication.jpg',  // Uploaded: Patek Philippe Grand Complication — rose gold Nautilus
+  pp4:  '/patek-complications-5205.jpg', // Uploaded: Patek Philippe Complications 5205 — steel Nautilus Tiffany
 };
 
 export const products: Product[] = _raw.map((p) => ({
