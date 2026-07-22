@@ -2248,7 +2248,8 @@ const _raw: Product[] = [
 
 /** Products with a pinned local image (overrides the URL generator). */
 const PINNED_IMAGES: Record<string, string> = {
-  an1: '/antique-vase.jpg', // Uploaded: Elegance Reimagined — painted ceramic vase
+  an1: '/antique-vase.jpg',   // Uploaded: Elegance Reimagined — painted ceramic vase
+  an2: '/persian-rug.webp',  // Uploaded: Antique Persian Rug — dark medallion pattern
 };
 
 export const products: Product[] = _raw.map((p) => ({
