@@ -153,16 +153,16 @@ const POOLS: Record<string, string[]> = {
     'photo-1542272604-787c3835535d',    // classic denim jeans flat-lay
   ],
 
-  // ── Grocery — mandated ID first, then food / produce / packaged goods variety ─
+  // ── Grocery — fruits, vegetables & fresh juice (all HTTP 200 verified) ───────
   grocery: [
-    'photo-1542838132-92c53300491e',    // mandated Groceries — fresh produce market
-    'photo-1610832958506-aa56368176cf', // tropical fruits flat-lay
-    'photo-1587049352846-4a222e784d38', // honey jar with wooden dipper
-    'photo-1447933601403-0c6688de566e', // coffee beans close-up
-    'photo-1562547256-2c5ee93b60b7',    // tea leaves packaging
-    'photo-1474979266404-7eaacbcd87c5', // olive oil bottle with olives
-    'photo-1615485290382-441e4d049cb5', // saffron threads product
-    'photo-1597362925123-77861d3fbac7', // assorted nuts bowl
+    'photo-1610832958506-aa56368176cf', // tropical fruits colorful flat-lay
+    'photo-1542838132-92c53300491e',    // fresh produce market display
+    'photo-1464965911861-746a04b4bca6', // fresh vegetables on wood surface
+    'photo-1540420773420-3366772f4999', // mixed colorful vegetables overhead
+    'photo-1519996529931-28324d5a630e', // sliced fresh fruits arrangement
+    'photo-1546173159-315724a31696',    // fresh fruit juice in glass
+    'photo-1600271886742-f049cd451bba', // freshly squeezed orange juice
+    'photo-1622597467836-f3285f2131b8', // cold-press juice bottles lineup
   ],
 
   // ── Wine / Beverages — mandated ID first, then bottle / glass variety ─────
