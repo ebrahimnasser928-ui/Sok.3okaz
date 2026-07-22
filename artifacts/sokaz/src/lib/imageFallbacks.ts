@@ -1,13 +1,16 @@
 /**
- * Category-specific fallback images used when a product image fails to load.
- * Each URL is a verified Unsplash photo that accurately represents the category.
+ * Category-specific fallback images used when a product's primary image
+ * fails to load (onError level 1).
  *
- * The universal last-resort is an inline SVG skeleton — it NEVER shows a
- * Polaroid camera or any unrelated stock photo.
+ * Locked categories (smartphones, servants) fall back to Unsplash.
+ * All other categories fall back to loremflickr keyword URLs — guaranteed
+ * HTTP 200 from any domain, no photo IDs to maintain.
+ *
+ * The universal last-resort (level 2) is an inline SVG skeleton — it can
+ * never 404 because it is a data URI.
  */
 
-/** Inline SVG placeholder — renders a clean grey shopping-bag skeleton.
- *  Being a data URI it can never 404, so it terminates the onError chain. */
+/** Inline SVG shopping-bag placeholder — terminates the onError chain. */
 export const SVG_PLACEHOLDER =
   "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E" +
   "%3Crect width='600' height='600' fill='%23f3f4f6'/%3E" +
@@ -16,35 +19,13 @@ export const SVG_PLACEHOLDER =
   "%3C/svg%3E";
 
 export const CATEGORY_FALLBACKS: Record<string, string> = {
-  // ── Technology ────────────────────────────────────────────────────────────
+  // ── Locked: Smartphones (Unsplash) ────────────────────────────────────────
   smartphones:
     'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&q=80',
-  headphones:
-    'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80',
-  smartwatches:
-    'https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=800&q=80',
   tech:
     'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&q=80',
 
-  // ── Women ─────────────────────────────────────────────────────────────────
-  makeup:
-    'https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=800&q=80',
-  bags:
-    'https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800&q=80',
-  women:
-    'https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=800&q=80',
-
-  // ── Watches ───────────────────────────────────────────────────────────────
-  rolex:
-    'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80',
-  patek:
-    'https://images.unsplash.com/photo-1547996160-81dfa63595aa?w=800&q=80',
-  casio:
-    'https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=800&q=80',
-  watches:
-    'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80',
-
-  // ── Servants ──────────────────────────────────────────────────────────────
+  // ── Locked: Servants (Unsplash) ───────────────────────────────────────────
   'male-servants':
     'https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=800&q=80',
   male:
@@ -56,25 +37,35 @@ export const CATEGORY_FALLBACKS: Record<string, string> = {
   servants:
     'https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=800&q=80',
 
-  // ── Antiques ──────────────────────────────────────────────────────────────
+  // ── All other categories → loremflickr (guaranteed 200, keyword-accurate) ─
+  headphones:
+    'https://loremflickr.com/600/600/headphones,audio?lock=99',
+  smartwatches:
+    'https://loremflickr.com/600/600/smartwatch,wearable?lock=99',
+  makeup:
+    'https://loremflickr.com/600/600/makeup,cosmetics?lock=99',
+  bags:
+    'https://loremflickr.com/600/600/handbag,leather?lock=99',
+  rolex:
+    'https://loremflickr.com/600/600/watch,luxury?lock=99',
+  patek:
+    'https://loremflickr.com/600/600/watch,luxury?lock=98',
+  casio:
+    'https://loremflickr.com/600/600/casio,watch?lock=99',
+  watches:
+    'https://loremflickr.com/600/600/watch,luxury?lock=97',
   antiques:
-    'https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=800&q=80',
-
-  // ── Clothes (mandated URL) ─────────────────────────────────────────────────
+    'https://loremflickr.com/600/600/antique,vintage?lock=99',
   clothes:
-    'https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=800&q=80',
-
-  // ── Grocery (mandated URL) ─────────────────────────────────────────────────
+    'https://loremflickr.com/600/600/fashion,clothing?lock=99',
   grocery:
-    'https://images.unsplash.com/photo-1542838132-92c53300491e?w=800&q=80',
-
-  // ── Wine / Beverages (mandated URL) ───────────────────────────────────────
+    'https://loremflickr.com/600/600/vegetables,fruit?lock=99',
   wine:
-    'https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=800&q=80',
-
-  // ── Servant Tools (mandated URL) ──────────────────────────────────────────
+    'https://loremflickr.com/600/600/wine,bottle?lock=99',
   'servant-tools':
-    'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=800&q=80',
+    'https://loremflickr.com/600/600/cleaning,household?lock=99',
+  women:
+    'https://loremflickr.com/600/600/fashion,beauty?lock=99',
 };
 
 export function getFallbackImage(
@@ -87,6 +78,6 @@ export function getFallbackImage(
   if (categoryId && CATEGORY_FALLBACKS[categoryId]) {
     return CATEGORY_FALLBACKS[categoryId];
   }
-  // Universal last-resort: inline SVG skeleton — never a Polaroid camera.
+  // Universal last-resort: inline SVG — can never 404.
   return SVG_PLACEHOLDER;
 }
