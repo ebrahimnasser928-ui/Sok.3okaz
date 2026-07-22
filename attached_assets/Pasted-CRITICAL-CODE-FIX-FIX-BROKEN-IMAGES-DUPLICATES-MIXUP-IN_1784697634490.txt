@@ -1,0 +1,58 @@
+CRITICAL CODE FIX: FIX BROKEN IMAGES, DUPLICATES & MIXUP IN WATCHES/CATEGORIES
+
+As seen in the recorded UI test, the store currently has 3 critical visual bugs:
+
+Broken/Empty Placeholder Images (Gray Shopping Bag): Servant Tools, Groceries, Wine, Clothes, and Antiques show empty gray shopping bags instead of actual product images.
+
+Identical Repeating Images: All products inside "Patek Philippe" and "Casio" display the exact same watch image repeated across the grid.
+
+Category Image Mixup: The "Rolex" sub-category is displaying makeup and cosmetics photos instead of luxury watches!
+
+You MUST apply this programmatic fix right now:
+
+1. FIX ROLEX & MAKEUP MIXUP:
+
+Open the Rolex product array/objects.
+
+Replace all cosmetics/makeup image URLs with verified luxury watch photos (e.g., https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800).
+
+2. DIVERSIFY PATEK PHILIPPE & CASIO IMAGES (NO DUPLICATES):
+
+Ensure every single item in Patek Philippe and Casio has a 100% unique photo URL so no two watches show the exact same image.
+
+3. RESTORE ALL BROKEN CATEGORIES WITH VALID HIGH-RES DIRECT LINKS:
+Hardcode these reliable, working product URLs into the database for the broken categories so they load real photos instead of the empty gray shopping bag icon:
+
+Servant Tools (أدوات الخدم):
+
+Item 1: https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=800
+
+Item 2: https://images.unsplash.com/photo-1558317374-067fb5f30001?w=800
+
+Grocery (البقالة):
+
+Item 1: https://images.unsplash.com/photo-1542838132-92c53300491e?w=800
+
+Item 2: https://images.unsplash.com/photo-1588964895597-cfccd6e2dbf9?w=800
+
+Wine & Beverages (النبيذ والمشروبات):
+
+Item 1: https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=800
+
+Item 2: https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=800
+
+Clothes (الملابس):
+
+Item 1: https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=800
+
+Item 2: https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=800
+
+Antiques (التحف):
+
+Item 1: https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=800
+
+4. SAFE FALLBACK:
+
+If any image fails to load, set onError to fall back to a clean SVG image icon, NOT an empty broken container or camera.
+
+Execute this targeted refactor now!

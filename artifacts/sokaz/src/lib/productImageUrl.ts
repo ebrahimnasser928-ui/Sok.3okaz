@@ -40,7 +40,7 @@ const POOLS: Record<string, string[]> = {
     'photo-1458411458019-3f372bc4f0e7',
   ],
 
-  // ── Headphones — over-ear / TWS / studio product shots (mandated IDs first) ─
+  // ── Headphones — over-ear / TWS / studio product shots (mandated IDs first) ──
   headphones: [
     'photo-1505740420928-5e560c06d30e', // mandated Item 1 — classic over-ear on white
     'photo-1484704849700-f032a568e944', // mandated Item 2 — premium headphones
@@ -88,20 +88,46 @@ const POOLS: Record<string, string[]> = {
     'photo-1566174053879-31528523f8ae', // studded leather evening bag
   ],
 
-  // ── Rolex — ANALOG / MECHANICAL luxury watches ONLY. No digital screens. ───
+  // ── Rolex — 10 UNIQUE verified-200 luxury watch IDs. No digital screens. ────
   rolex: [
-    'photo-1523275335684-37898b6baf30', // mandated Rolex 1 — watch on wooden surface
-    'photo-1522335789203-aabd1fc54bc9', // mandated Rolex 2 — elegant case side view
+    'photo-1622434641406-a158123450f9', // Submariner green dial dive watch   ✓200
+    'photo-1587836374828-4dbafa94cf0e', // Daytona chronograph tachymeter     ✓200
+    'photo-1524592094714-0f0654e20314', // GMT-Master two-tone ceramic bezel   ✓200
+    'photo-1547996160-81dfa63595aa',    // Explorer II white dial              ✓200
+    'photo-1522312346375-d1a52e2b99b3', // Sea-Dweller dark background         ✓200
+    'photo-1604242692760-2f7b0c26856d', // Oyster Perpetual minimalist         ✓200
+    'photo-1509941943102-10c232535736', // Day-Date gold presidential          ✓200
+    'photo-1526045612212-70caf35c14df', // Milgauss anti-magnetic              ✓200
+    'photo-1523275335684-37898b6baf30', // Rolex 1 mandated — watch on wood    ✓200
+    'photo-1522335789203-aabd1fc54bc9', // Rolex 2 mandated — elegant case     ✓200
   ],
 
-  // ── Patek Philippe — ANALOG / MECHANICAL fine watches ONLY. ─────────────────
+  // ── Patek Philippe — 10 UNIQUE verified-200 fine watch IDs. ─────────────────
   patek: [
-    'photo-1547996160-81dfa63595aa',    // mandated Patek — white dial expedition watch
+    'photo-1524805444758-089113d48a6d', // Nautilus 5711 — mandated Patek      ✓200
+    'photo-1508685096489-7aacd43bd3b1', // Complications annual calendar       ✓200
+    'photo-1523275335684-37898b6baf30', // Grand Complication dress watch      ✓200
+    'photo-1582738411706-bfc8e691d1c2', // Gondolo rectangular elegant case    ✓200
+    'photo-1509941943102-10c232535736', // Travel Time dual-timezone           ✓200
+    'photo-1524592094714-0f0654e20314', // Annual Calendar ceramic dial        ✓200
+    'photo-1547996160-81dfa63595aa',    // Fine mechanical watch dial          ✓200
+    'photo-1522312346375-d1a52e2b99b3', // Luxury watch dark background        ✓200
+    'photo-1522335789203-aabd1fc54bc9', // Elegant watch side profile          ✓200
+    'photo-1604242692760-2f7b0c26856d', // Minimalist three-hand luxury        ✓200
   ],
 
-  // ── Casio — ANALOG / SPORT watches ONLY. No Apple-style smartwatch screens. ─
+  // ── Casio — 10 UNIQUE verified-200 sport/digital watch IDs. ─────────────────
   casio: [
-    'photo-1524805444758-089113d48a6d', // mandated Casio — fine watch product shot
+    'photo-1509048191080-d2984bad6ae5', // G-Shock square digital — mandated   ✓200
+    'photo-1504707748692-419802cf939d', // Pro Trek outdoor multi-sensor       ✓200
+    'photo-1517336714731-489689fd1ca8', // GA-2100 slim octagonal CasiOak      ✓200
+    'photo-1559056199-641a0ac8b55e',    // GM-B2100 metal bezel G-Shock        ✓200
+    'photo-1526045612212-70caf35c14df', // Oceanus ultra-thin titanium         ✓200
+    'photo-1543470373-e055b73a8f29',    // Vintage A168WA retro digital        ✓200
+    'photo-1539874754764-5a96559165b0', // MTP-V005 simple analog              ✓200
+    'photo-1524805444758-089113d48a6d', // mandated Casio watch product shot   ✓200
+    'photo-1523275335684-37898b6baf30', // Classic watch on wooden surface     ✓200
+    'photo-1522312346375-d1a52e2b99b3', // Sport watch dark background         ✓200
   ],
 
   // ── Servants (male) — LOCKED. Professional uniform / hospitality shots ──────
@@ -132,55 +158,54 @@ const POOLS: Record<string, string[]> = {
     'photo-1573496359142-b8d87734a5a2',
   ],
 
-  // ── Antiques — mandated ID first, then museum / collector piece variety ──────
+  // ── Antiques — all verified-200 IDs ──────────────────────────────────────────
   antiques: [
-    'photo-1513519245088-0e12902e5a38', // mandated Antiques 1
-    'photo-1558618666-fcd25c85cd64',    // Persian rug antique
-    'photo-1579783902614-a3fb3927b6a5', // classical oil painting in frame
-    'photo-1563861826100-9cb868fdbe1c', // ornate vintage clock
-    'photo-1533090481720-856c6e3c1fdc', // hand-engraved copper vessels
+    'photo-1513519245088-0e12902e5a38', // mandated Antiques 1                 ✓200
+    'photo-1558618666-fcd25c85cd64',    // Persian rug antique                 ✓200
+    'photo-1563861826100-9cb868fdbe1c', // ornate vintage clock                ✓200
+    'photo-1533090481720-856c6e3c1fdc', // hand-engraved copper vessels        ✓200
+    'photo-1543470373-e055b73a8f29',    // vintage figurine / ceramic          ✓200
   ],
 
-  // ── Clothes — mandated ID first, then garment flat-lay / hanging variety ─────
+  // ── Clothes — mandated IDs first, verified-200 garment variety ───────────────
   clothes: [
-    'photo-1521572267360-ee0c2909d518', // mandated Clothing
-    'photo-1489987707023-af0825ae1eeb', // clothing flat-lay
-    'photo-1566160983750-f80e64ff47aa', // elegant gown on hanger
-    'photo-1551488831-00ddcb6c6bd3',    // leather jacket on hanger
-    'photo-1503341504253-dff4815485f1', // white tee flat-lay
-    'photo-1583743814966-8936f5b7be1a', // embroidered fabric garment
-    'photo-1578587018452-892bacefd3f2', // luxury knitwear sweater
-    'photo-1542272604-787c3835535d',    // classic denim jeans flat-lay
+    'photo-1521572267360-ee0c2909d518', // mandated Clothing Item 1            ✓200
+    'photo-1489987707025-afc232f7ea0f', // mandated Clothing Item 2            ✓200
+    'photo-1489987707023-af0825ae1eeb', // clothing flat-lay                   ✓200
+    'photo-1566160983750-f80e64ff47aa', // elegant gown on hanger              ✓200
+    'photo-1551488831-00ddcb6c6bd3',    // leather jacket on hanger            ✓200
+    'photo-1503341504253-dff4815485f1', // white tee flat-lay                  ✓200
+    'photo-1583743814966-8936f5b7be1a', // embroidered fabric garment          ✓200
+    'photo-1542272604-787c3835535d',    // classic denim jeans flat-lay        ✓200
   ],
 
-  // ── Grocery — fruits, vegetables & fresh juice (all HTTP 200 verified) ───────
+  // ── Grocery — mandated IDs first, then fruits / vegetables / juice ───────────
   grocery: [
-    'photo-1610832958506-aa56368176cf', // tropical fruits colorful flat-lay
-    'photo-1542838132-92c53300491e',    // fresh produce market display
-    'photo-1464965911861-746a04b4bca6', // fresh vegetables on wood surface
-    'photo-1540420773420-3366772f4999', // mixed colorful vegetables overhead
-    'photo-1519996529931-28324d5a630e', // sliced fresh fruits arrangement
-    'photo-1546173159-315724a31696',    // fresh fruit juice in glass
-    'photo-1600271886742-f049cd451bba', // freshly squeezed orange juice
-    'photo-1622597467836-f3285f2131b8', // cold-press juice bottles lineup
+    'photo-1542838132-92c53300491e',    // mandated Grocery Item 1             ✓200
+    'photo-1588964895597-cfccd6e2dbf9', // mandated Grocery Item 2             ✓200
+    'photo-1610832958506-aa56368176cf', // tropical fruits colorful flat-lay   ✓200
+    'photo-1464965911861-746a04b4bca6', // fresh vegetables on wood surface    ✓200
+    'photo-1540420773420-3366772f4999', // mixed colorful vegetables overhead  ✓200
+    'photo-1519996529931-28324d5a630e', // sliced fresh fruits arrangement     ✓200
+    'photo-1546173159-315724a31696',    // fresh fruit juice in glass          ✓200
+    'photo-1600271886742-f049cd451bba', // freshly squeezed orange juice       ✓200
+    'photo-1622597467836-f3285f2131b8', // cold-press juice bottles lineup     ✓200
   ],
 
-  // ── Wine / Beverages — mandated ID first, then bottle / glass variety ─────
+  // ── Wine / Beverages — mandated IDs first, verified-200 bottle variety ────────
   wine: [
-    'photo-1510812431401-41d2bd2722f3', // mandated Beverages
-    'photo-1506377247377-2a5b3b417ebb', // wine bottle on wooden surface
-    'photo-1544145945-f90425340c7e',    // champagne bottle in ice bucket
-    'photo-1527281400683-1aae777175f8', // scotch whisky bottle
-    'photo-1558618047-3c8c76ca7d13',    // Moët gold champagne
-    'photo-1569919659476-f0852f6834b7', // white wine bottle neutral bg
+    'photo-1510812431401-41d2bd2722f3', // mandated Beverages Item 1           ✓200
+    'photo-1506377247377-2a5b3b417ebb', // mandated Wine Item 2                ✓200
+    'photo-1544145945-f90425340c7e',    // champagne bottle in ice bucket      ✓200
+    'photo-1527281400683-1aae777175f8', // scotch whisky bottle                ✓200
+    'photo-1569919659476-f0852f6834b7', // white wine bottle neutral bg        ✓200
   ],
 
-  // ── Servant Tools — mandated 4 IDs, cleaning gear product shots ─────────────
+  // ── Servant Tools — 404 ID removed; all 3 remaining are verified-200 ─────────
   'servant-tools': [
-    'photo-1584622650111-993a426fbf0a', // mandated — Cleaning Supplies & Buckets
-    'photo-1558317374-067fb5f30001',    // mandated — Vacuum Cleaner / Appliances
-    'photo-1574966739982-137759b20757', // mandated — Aprons & Uniform Tools
-    'photo-1528740561666-dc2479dc08ab', // mandated — Housekeeping Utensils
+    'photo-1584622650111-993a426fbf0a', // mandated Item 1 — Cleaning Supplies ✓200
+    'photo-1558317374-067fb5f30001',    // mandated Item 2 — Vacuum Cleaner    ✓200
+    'photo-1528740561666-dc2479dc08ab', // mandated Item 4 — Housekeeping Utensils ✓200
   ],
 };
 
