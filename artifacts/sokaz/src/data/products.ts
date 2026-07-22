@@ -2287,6 +2287,7 @@ const PINNED_IMAGES: Record<string, string> = {
   st5:  '/wmf-kitchen-knives.webp',  // Uploaded: WMF German Kitchen Knives Set — black block with full knife set
   st1:  '/dyson-v15.jpg',                   // Uploaded: Dyson V15 Detect Cordless — Philips bagless vacuum black & blue
   st2:  '/samsung-washing-machine.webp',   // Uploaded: Samsung 10kg Washing Machine — dark front-loader in laundry room
+  st4:  '/irobot-roomba.jpg',             // Uploaded: iRobot Roomba j9+ — Eufy robot vacuum with mop & app
   rx2:  '/rolex-daytona.jpg',              // Uploaded: Rolex Cosmograph Daytona — Datejust 41 green jubilee steel
   rx7:  '/rolex-oyster-perpetual.webp',   // Uploaded: Rolex Oyster Perpetual — rose gold ruby diamond bezel
   rx4:  '/rolex-gmt-master-ii.jpg',      // Uploaded: Rolex GMT-Master II — Datejust black diamond dial jubilee
