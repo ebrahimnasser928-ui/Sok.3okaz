@@ -2252,7 +2252,8 @@ const PINNED_IMAGES: Record<string, string> = {
   an2: '/persian-rug.webp',    // Uploaded: Antique Persian Rug — dark medallion pattern
   an3: '/arabian-dagger.jpg',   // Uploaded: Jeweled Arabian Dagger — khanjar with sheath
   an9:  '/italian-majolica.jpg',  // Uploaded: Italian Majolica Ceramic — floral painted vase
-  cl10: '/moroccan-kaftan.webp', // Uploaded: Luxury Moroccan Kaftan — velvet with gold embroidery
+  cl10: '/moroccan-kaftan.webp',  // Uploaded: Luxury Moroccan Kaftan — velvet with gold embroidery
+  cl8:  '/versace-sweater.jpg',  // Uploaded: Versace Wool Sweater — green v-neck long sleeve top
 };
 
 export const products: Product[] = _raw.map((p) => ({
