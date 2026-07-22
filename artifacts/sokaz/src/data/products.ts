@@ -2270,6 +2270,7 @@ const PINNED_IMAGES: Record<string, string> = {
   cs6:  '/casio-oceanus.jpg',       // Uploaded: Casio Oceanus OCW-S6000 — black diver bezel rubber strap WR200M
   cs10: '/casio-mtp-v005.jpg',     // Uploaded: Casio MTP-V005 — vintage 90s LAQ-2000L ana-digi steel bracelet
   bg3:  '/gucci-gg-marmont.jpg',  // Uploaded: Gucci GG Marmont — navy croc-embossed patent leather tote
+  bg4:  '/prada-saffiano.webp',  // Uploaded: Prada Saffiano Bag — black quilted crossbody with mini pouch
 };
 
 export const products: Product[] = _raw.map((p) => ({
