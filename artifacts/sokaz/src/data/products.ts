@@ -2260,6 +2260,7 @@ const PINNED_IMAGES: Record<string, string> = {
   pp9:  '/patek-golden-ellipse.jpg',    // Uploaded: Patek Philippe Golden Ellipse 3738 — rose gold chronograph in box
   pp7:  '/patek-twenty4.jpg',          // Uploaded: Patek Philippe Twenty~4 4910 — steel Cubitus green dial
   pp2:  '/patek-calatrava-5196.jpg',  // Uploaded: Patek Philippe Calatrava 5196 — annual calendar moon phase
+  pp1:  '/patek-nautilus-5711.webp', // Uploaded: Patek Philippe Nautilus 5711 — enamel art dial Tokyo exhibition
 };
 
 export const products: Product[] = _raw.map((p) => ({
