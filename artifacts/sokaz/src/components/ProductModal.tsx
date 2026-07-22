@@ -3,8 +3,9 @@ import { X, Star, Minus, Plus, ShoppingCart, CreditCard } from 'lucide-react';
 import { Product } from '../data/products';
 import { formatCurrency } from '../lib/utils';
 import { useCart } from '../context/CartContext';
-import { useState } from 'react';
+import { useState, useCallback } from 'react';
 import { CheckoutModal } from './CheckoutModal';
+import { getFallbackImage } from '../lib/imageFallbacks';
 
 interface ProductModalProps {
   product: Product;
@@ -13,9 +14,24 @@ interface ProductModalProps {
 }
 
 export function ProductModal({ product, isOpen, onClose }: ProductModalProps) {
-  const { addItem, setIsCartOpen } = useCart();
+  const { addItem } = useCart();
   const [quantity, setQuantity] = useState(1);
   const [isCheckoutOpen, setIsCheckoutOpen] = useState(false);
+  const [imgSrc, setImgSrc] = useState(product.image);
+  const [fallbackUsed, setFallbackUsed] = useState(false);
+
+  const handleImgError = useCallback(() => {
+    if (!fallbackUsed) {
+      setFallbackUsed(true);
+      setImgSrc(getFallbackImage(product.subcategoryId, product.categoryId));
+    }
+  }, [fallbackUsed, product.subcategoryId, product.categoryId]);
+
+  // Reset image state when product changes
+  const handleOpen = () => {
+    setImgSrc(product.image);
+    setFallbackUsed(false);
+  };
 
   const handleAddToCart = () => {
     addItem(product, quantity);
@@ -25,13 +41,12 @@ export function ProductModal({ product, isOpen, onClose }: ProductModalProps) {
   const handleBuyNow = () => {
     addItem(product, quantity);
     onClose();
-    // Open checkout directly
     setTimeout(() => setIsCheckoutOpen(true), 300);
   };
 
   return (
     <>
-      <AnimatePresence>
+      <AnimatePresence onExitComplete={handleOpen}>
         {isOpen && (
           <>
             <motion.div
@@ -49,7 +64,7 @@ export function ProductModal({ product, isOpen, onClose }: ProductModalProps) {
                 className="bg-background rounded-3xl w-full max-w-4xl overflow-hidden shadow-2xl flex flex-col md:flex-row relative cursor-default"
                 dir="rtl"
               >
-                <button 
+                <button
                   onClick={onClose}
                   className="absolute top-4 left-4 z-10 p-2 bg-background/80 backdrop-blur-md rounded-full hover:bg-muted transition-colors shadow-sm"
                 >
@@ -57,9 +72,10 @@ export function ProductModal({ product, isOpen, onClose }: ProductModalProps) {
                 </button>
 
                 <div className="w-full md:w-1/2 aspect-square md:aspect-auto bg-muted">
-                  <img 
-                    src={product.image} 
+                  <img
+                    src={imgSrc}
                     alt={product.nameEn}
+                    onError={handleImgError}
                     className="w-full h-full object-cover"
                   />
                 </div>
@@ -101,14 +117,14 @@ export function ProductModal({ product, isOpen, onClose }: ProductModalProps) {
                     <div className="flex items-center justify-between p-3 border border-border rounded-xl">
                       <span className="font-cairo font-semibold">الكمية / Quantity</span>
                       <div className="flex items-center gap-4 bg-muted rounded-lg p-1">
-                        <button 
+                        <button
                           onClick={() => setQuantity(Math.max(1, quantity - 1))}
                           className="w-8 h-8 flex items-center justify-center bg-background rounded shadow-sm hover:text-primary"
                         >
                           <Minus className="w-4 h-4" />
                         </button>
                         <span className="font-outfit font-bold w-6 text-center">{quantity}</span>
-                        <button 
+                        <button
                           onClick={() => setQuantity(quantity + 1)}
                           className="w-8 h-8 flex items-center justify-center bg-background rounded shadow-sm hover:text-primary"
                         >
@@ -118,7 +134,7 @@ export function ProductModal({ product, isOpen, onClose }: ProductModalProps) {
                     </div>
 
                     <div className="flex gap-3">
-                      <button 
+                      <button
                         onClick={handleAddToCart}
                         className="flex-1 py-4 bg-secondary text-secondary-foreground font-bold rounded-xl hover:bg-secondary/80 transition-colors flex flex-col items-center justify-center gap-1"
                       >
@@ -127,7 +143,7 @@ export function ProductModal({ product, isOpen, onClose }: ProductModalProps) {
                         </span>
                         <span className="font-outfit text-[10px] opacity-70 uppercase tracking-wider">Add to Cart</span>
                       </button>
-                      <button 
+                      <button
                         onClick={handleBuyNow}
                         className="flex-1 py-4 bg-primary text-primary-foreground font-bold rounded-xl hover:bg-primary/90 transition-transform active:scale-[0.98] flex flex-col items-center justify-center gap-1 shadow-lg shadow-primary/20"
                       >

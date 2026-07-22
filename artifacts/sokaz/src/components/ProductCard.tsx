@@ -3,16 +3,26 @@ import { Star, ShoppingCart } from 'lucide-react';
 import { Product } from '../data/products';
 import { formatCurrency } from '../lib/utils';
 import { useCart } from '../context/CartContext';
-import { useState } from 'react';
+import { useState, useCallback } from 'react';
 import { ProductModal } from './ProductModal';
+import { getFallbackImage } from '../lib/imageFallbacks';
 
 interface ProductCardProps {
   product: Product;
 }
 
 export function ProductCard({ product }: ProductCardProps) {
-  const { addItem, setIsCartOpen } = useCart();
+  const { addItem } = useCart();
   const [isModalOpen, setIsModalOpen] = useState(false);
+  const [imgSrc, setImgSrc] = useState(product.image);
+  const [fallbackUsed, setFallbackUsed] = useState(false);
+
+  const handleImgError = useCallback(() => {
+    if (!fallbackUsed) {
+      setFallbackUsed(true);
+      setImgSrc(getFallbackImage(product.subcategoryId, product.categoryId));
+    }
+  }, [fallbackUsed, product.subcategoryId, product.categoryId]);
 
   const handleAddToCart = (e: React.MouseEvent) => {
     e.stopPropagation();
@@ -22,21 +32,21 @@ export function ProductCard({ product }: ProductCardProps) {
   const handleBuyNow = (e: React.MouseEvent) => {
     e.stopPropagation();
     addItem(product);
-    // Opening cart handles the checkout flow initiation in our design
   };
 
   return (
     <>
-      <motion.div 
+      <motion.div
         whileHover={{ y: -5 }}
         className="group flex flex-col bg-card border border-border rounded-2xl overflow-hidden cursor-pointer hover:shadow-xl transition-all duration-300"
         onClick={() => setIsModalOpen(true)}
         dir="rtl"
       >
         <div className="relative aspect-[4/3] overflow-hidden bg-muted">
-          <img 
-            src={product.image} 
+          <img
+            src={imgSrc}
             alt={product.nameEn}
+            onError={handleImgError}
             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
           />
           <div className="absolute top-3 right-3 bg-background/90 backdrop-blur-sm px-2 py-1 rounded-lg flex items-center gap-1 shadow-sm">
@@ -62,13 +72,13 @@ export function ProductCard({ product }: ProductCardProps) {
           </div>
 
           <div className="flex gap-2">
-            <button 
+            <button
               onClick={handleAddToCart}
               className="flex items-center justify-center p-3 bg-secondary text-secondary-foreground rounded-xl hover:bg-secondary/80 transition-colors"
             >
               <ShoppingCart className="w-5 h-5" />
             </button>
-            <button 
+            <button
               onClick={handleBuyNow}
               className="flex-1 bg-primary text-primary-foreground font-bold rounded-xl hover:bg-primary/90 transition-colors flex flex-col items-center justify-center py-2"
             >
@@ -79,10 +89,10 @@ export function ProductCard({ product }: ProductCardProps) {
         </div>
       </motion.div>
 
-      <ProductModal 
-        product={product} 
-        isOpen={isModalOpen} 
-        onClose={() => setIsModalOpen(false)} 
+      <ProductModal
+        product={product}
+        isOpen={isModalOpen}
+        onClose={() => setIsModalOpen(false)}
       />
     </>
   );
