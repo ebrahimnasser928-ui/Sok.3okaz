@@ -2246,7 +2246,12 @@ const _raw: Product[] = [
   ...servantTools,
 ];
 
+/** Products with a pinned local image (overrides the URL generator). */
+const PINNED_IMAGES: Record<string, string> = {
+  an1: '/antique-vase.jpg', // Uploaded: Elegance Reimagined — painted ceramic vase
+};
+
 export const products: Product[] = _raw.map((p) => ({
   ...p,
-  image: buildProductImageUrl(p.id, p.subcategoryId, p.categoryId),
+  image: PINNED_IMAGES[p.id] ?? buildProductImageUrl(p.id, p.subcategoryId, p.categoryId),
 }));
