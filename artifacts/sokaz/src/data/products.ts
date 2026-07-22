@@ -2276,6 +2276,7 @@ const PINNED_IMAGES: Record<string, string> = {
   st2:  '/samsung-washing-machine.webp',   // Uploaded: Samsung 10kg Washing Machine — dark front-loader in laundry room
   st4:  '/irobot-roomba.jpg',             // Uploaded: iRobot Roomba j9+ — Eufy robot vacuum with mop & app
   st9:  '/samsung-microwave.webp',       // Uploaded: Samsung 32L Smart Microwave — Panasonic black touch panel
+  st7:  '/steam-mop.webp',             // Uploaded: Steam Mop Floor Sanitiser — Tineco cordless wet-dry upright
   rx2:  '/rolex-daytona.jpg',              // Uploaded: Rolex Cosmograph Daytona — Datejust 41 green jubilee steel
   rx7:  '/rolex-oyster-perpetual.webp',   // Uploaded: Rolex Oyster Perpetual — rose gold ruby diamond bezel
   rx4:  '/rolex-gmt-master-ii.jpg',      // Uploaded: Rolex GMT-Master II — Datejust black diamond dial jubilee
