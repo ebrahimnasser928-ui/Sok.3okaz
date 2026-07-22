@@ -2286,6 +2286,7 @@ const PINNED_IMAGES: Record<string, string> = {
   hp5:  '/beats-studio-pro.jpg',     // Uploaded: Beats Studio Pro — navy blue over-ear with b logo
   hp6:  '/sony-wf1000xm5.jpg',      // Uploaded: Sony WF-1000XM5 — silver TWS earbuds in rounded case
   hp7:  '/jbl-tour-pro-2.jpg',     // Uploaded: JBL Tour Pro 2 — champagne TWS with smart touchscreen case
+  hp8:  '/bang-olufsen-h95.jpg',  // Uploaded: Bang & Olufsen H95 — chestnut brown Beoplay leather over-ear
   rx2:  '/rolex-daytona.jpg',              // Uploaded: Rolex Cosmograph Daytona — Datejust 41 green jubilee steel
   rx7:  '/rolex-oyster-perpetual.webp',   // Uploaded: Rolex Oyster Perpetual — rose gold ruby diamond bezel
   rx4:  '/rolex-gmt-master-ii.jpg',      // Uploaded: Rolex GMT-Master II — Datejust black diamond dial jubilee
