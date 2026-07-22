@@ -2206,19 +2206,6 @@ const servantTools: Product[] = [
     descriptionEn: "Smart 32 L microwave with grill and hot air convection.",
     categoryId: "servant-tools"
   },
-  {
-    id: "st10",
-    nameAr: "مضخة ضغط عالٍ Kärcher K5",
-    nameEn: "Kärcher K5 High-Pressure Washer",
-    price: 4500,
-    rating: 4.6,
-    reviews: 130,
-    // Pressure washer unit product shot
-    image: "https://images.unsplash.com/photo-1585776245991-cf89dd7fc73a?w=800&q=80",
-    descriptionAr: "مضخة ضغط عالٍ Kärcher لتنظيف السيارات والأفنية والواجهات.",
-    descriptionEn: "Kärcher high-pressure washer for cars, yards and facades.",
-    categoryId: "servant-tools"
-  },
 ];
 
 // ─────────────────────────────────────────────────────────────────────────────
