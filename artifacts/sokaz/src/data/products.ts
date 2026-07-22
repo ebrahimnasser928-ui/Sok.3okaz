@@ -2280,6 +2280,7 @@ const PINNED_IMAGES: Record<string, string> = {
   st3:  '/philips-steam-iron.jpg',      // Uploaded: Philips PerfectCare Steam Iron — Doscher handheld garment steamer set
   st6:  '/kitchenaid-stand-mixer.webp',    // Uploaded: KitchenAid Artisan Stand Mixer — Cuisinart dark blender
   hp4:  '/sennheiser-momentum-4.jpg',     // Uploaded: Sennheiser Momentum 4 — TWS earbuds bronze in fabric case
+  hp1:  '/sony-wh1000xm5.jpg',          // Uploaded: Sony WH-1000XM5 — black over-ear noise cancelling headphones
   rx2:  '/rolex-daytona.jpg',              // Uploaded: Rolex Cosmograph Daytona — Datejust 41 green jubilee steel
   rx7:  '/rolex-oyster-perpetual.webp',   // Uploaded: Rolex Oyster Perpetual — rose gold ruby diamond bezel
   rx4:  '/rolex-gmt-master-ii.jpg',      // Uploaded: Rolex GMT-Master II — Datejust black diamond dial jubilee
