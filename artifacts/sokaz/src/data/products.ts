@@ -2265,6 +2265,7 @@ const PINNED_IMAGES: Record<string, string> = {
   pp8:  '/patek-travel-time-5224.jpg',    // Uploaded: Patek Philippe Travel Time 5224 — black Roman dial steel
   cs7:  '/casio-vintage-a168wa.jpg',    // Uploaded: Casio Vintage A168WA — steel analog white dial WR50M
   cs4:  '/casio-ga2100-casioak.jpg',   // Uploaded: Casio G-Shock GA-2100 CasiOak — steel analog blue dial WR50M
+  cs5:  '/casio-gmb2100.webp',        // Uploaded: Casio G-Shock GM-B2100 — black quartz square dial rose gold
 };
 
 export const products: Product[] = _raw.map((p) => ({
