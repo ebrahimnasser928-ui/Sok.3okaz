@@ -2272,6 +2272,7 @@ const PINNED_IMAGES: Record<string, string> = {
   bg3:  '/gucci-gg-marmont.jpg',  // Uploaded: Gucci GG Marmont — navy croc-embossed patent leather tote
   bg4:  '/prada-saffiano.webp',      // Uploaded: Prada Saffiano Bag — black quilted crossbody with mini pouch
   bg8:  '/kate-spade-new-york.jpg', // Uploaded: Kate Spade New York — brown croc-embossed structured tote
+  bg9:  '/burberry-lola.jpg',      // Uploaded: Burberry Lola Bag — black patent LV-monogram shell with cherry charm
 };
 
 export const products: Product[] = _raw.map((p) => ({
