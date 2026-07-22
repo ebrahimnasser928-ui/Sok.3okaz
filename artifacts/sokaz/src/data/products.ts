@@ -2266,6 +2266,7 @@ const PINNED_IMAGES: Record<string, string> = {
   cs7:  '/casio-vintage-a168wa.jpg',    // Uploaded: Casio Vintage A168WA — steel analog white dial WR50M
   cs4:  '/casio-ga2100-casioak.jpg',   // Uploaded: Casio G-Shock GA-2100 CasiOak — steel analog blue dial WR50M
   cs5:  '/casio-gmb2100.webp',        // Uploaded: Casio G-Shock GM-B2100 — black quartz square dial rose gold
+  cs9:  '/casio-wave-ceptor.jpg',    // Uploaded: Casio Wave Ceptor WVA — black digital illuminator 10yr battery
 };
 
 export const products: Product[] = _raw.map((p) => ({
