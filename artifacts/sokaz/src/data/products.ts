@@ -2283,7 +2283,8 @@ const PINNED_IMAGES: Record<string, string> = {
   gr9:  '/mixed-nuts.webp',         // Uploaded: Premium Mixed Nuts 1kg — almonds, cashews & raisins in wood bowl
   gr10: '/french-organic-milk.jpg',     // Uploaded: French Organic Milk 12L — blue carton with glass of milk
   gr1:  '/tropical-fruit-basket.jpg',  // Uploaded: Luxury Tropical Fruit Basket — wicker basket with mixed fruits & sunflowers
-  rx2:  '/rolex-daytona.jpg',         // Uploaded: Rolex Cosmograph Daytona — Datejust 41 green jubilee steel
+  rx2:  '/rolex-daytona.jpg',              // Uploaded: Rolex Cosmograph Daytona — Datejust 41 green jubilee steel
+  rx7:  '/rolex-oyster-perpetual.webp',   // Uploaded: Rolex Oyster Perpetual — rose gold ruby diamond bezel
 };
 
 export const products: Product[] = _raw.map((p) => ({
