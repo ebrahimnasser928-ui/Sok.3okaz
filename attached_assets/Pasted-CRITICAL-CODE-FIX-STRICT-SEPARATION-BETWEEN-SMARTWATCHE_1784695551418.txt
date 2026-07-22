@@ -1,0 +1,50 @@
+CRITICAL CODE FIX: STRICT SEPARATION BETWEEN SMARTWATCHES & CLASSIC WATCHES
+
+The previous image assignment mixed up Smartwatches (digital/Apple-style) with Classic/Luxury Watches (analog/Rolex-style). You MUST enforce a strict separation in the product data and image resolution logic.
+
+1. ABSOLUTE LOCK ON WORKING CATEGORIES:
+
+DO NOT touch or modify Smartphones or Servants/Services (Men & Women) under any circumstances. They are 100% correct.
+
+2. STRICT CATEGORY SEPARATION FOR WATCHES (CRITICAL):
+
+Category A: Smartwatches (ساعات ذكية):
+
+MUST use keywords and images strictly restricted to digital smartwatches, fitness bands, and screen-based wearables (e.g., smartwatch, apple-watch, fitness-tracker-watch).
+
+STRICTLY PROHIBITED: Do NOT display mechanical dials, leather straps, or analog Rolex/Casio/Patek Philippe styles in this category.
+
+Category B: Classic & Luxury Watches (ساعات كلاسيكية وفخمة):
+
+MUST use keywords and images strictly restricted to analog, mechanical, and luxury timepieces:
+
+Rolex: rolex-watch, luxury-chronograph
+
+Patek Philippe: mechanical-watch-dial, patek-philippe
+
+Casio: casio-g-shock, analog-wrist-watch
+
+STRICTLY PROHIBITED: Do NOT display digital screens, Apple-style smartwatches, or black touchscreen faces in this category.
+
+3. PROGRAMMATIC DYNAMIC IMAGE SEEDING FOR REMAINING BROKEN CATEGORIES:
+Assign distinct, unique English image tags for all other broken categories so no duplicates or generic human photos appear:
+
+Headphones: headphones, wireless-earbuds, audio-gear.
+
+Makeup: lipstick-cosmetics, makeup-palette, perfume-bottle.
+
+Bags: leather-handbag, designer-purse.
+
+Servant Tools / Cleaning: cleaning-supplies-bucket, vacuum-cleaner, housekeeping-tools.
+
+Groceries & Beverages: packaged-grocery, beverage-bottle, fresh-produce.
+
+Antiques: antique-vintage-decor, statue-ornament.
+
+4. ENFORCE UNIQUE PRODUCT IMAGES & REACT FALLBACK:
+
+Ensure every single product rendered inside any category gets a 100% unique image URL string (append product IDs/slugs to prevent image duplication).
+
+Apply an onError fallback on all React <img> tags to ensure broken links automatically default to a clean category icon instead of showing broken images.
+
+Execute this strict separation and update the product catalog now!
