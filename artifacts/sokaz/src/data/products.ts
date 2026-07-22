@@ -2276,6 +2276,7 @@ const PINNED_IMAGES: Record<string, string> = {
   gr4:  '/madinah-dates.jpg',         // Uploaded: Royal Madinah Dates Gift Box — Medjool dates in white bowl
   gr5:  '/arabic-coffee-blend.jpg',  // Uploaded: Premium Arabic Coffee Blend 500g — beans in Arabic finjan cup
   gr2:  '/sinai-honey.jpg',         // Uploaded: Authentic Sinai Honey 1kg — glass jar with wooden dipper & daisies
+  gr6:  '/ceylon-red-tea.jpg',     // Uploaded: Premium Ceylon Red Tea — loose leaf black tea with rose petals
 };
 
 export const products: Product[] = _raw.map((p) => ({
