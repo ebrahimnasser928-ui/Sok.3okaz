@@ -2273,6 +2273,7 @@ const PINNED_IMAGES: Record<string, string> = {
   bg4:  '/prada-saffiano.webp',      // Uploaded: Prada Saffiano Bag — black quilted crossbody with mini pouch
   bg8:  '/kate-spade-new-york.jpg', // Uploaded: Kate Spade New York — brown croc-embossed structured tote
   bg9:  '/burberry-lola.jpg',      // Uploaded: Burberry Lola Bag — black patent LV-monogram shell with cherry charm
+  gr4:  '/madinah-dates.jpg',     // Uploaded: Royal Madinah Dates Gift Box — Medjool dates in white bowl
 };
 
 export const products: Product[] = _raw.map((p) => ({
