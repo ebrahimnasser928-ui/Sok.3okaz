@@ -2253,7 +2253,8 @@ const PINNED_IMAGES: Record<string, string> = {
   an3: '/arabian-dagger.jpg',   // Uploaded: Jeweled Arabian Dagger — khanjar with sheath
   an9:  '/italian-majolica.jpg',  // Uploaded: Italian Majolica Ceramic — floral painted vase
   cl10: '/moroccan-kaftan.webp',  // Uploaded: Luxury Moroccan Kaftan — velvet with gold embroidery
-  cl8:  '/versace-sweater.jpg',  // Uploaded: Versace Wool Sweater — green v-neck long sleeve top
+  cl8:  '/versace-sweater.jpg',        // Uploaded: Versace Wool Sweater — green v-neck long sleeve top
+  pp5:  '/patek-grand-complication.jpg', // Uploaded: Patek Philippe Grand Complication — rose gold Nautilus
 };
 
 export const products: Product[] = _raw.map((p) => ({
