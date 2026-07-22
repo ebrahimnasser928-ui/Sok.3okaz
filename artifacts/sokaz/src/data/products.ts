@@ -2278,7 +2278,8 @@ const PINNED_IMAGES: Record<string, string> = {
   st9:  '/samsung-microwave.webp',       // Uploaded: Samsung 32L Smart Microwave — Panasonic black touch panel
   st7:  '/steam-mop.webp',             // Uploaded: Steam Mop Floor Sanitiser — Tineco cordless wet-dry upright
   st3:  '/philips-steam-iron.jpg',      // Uploaded: Philips PerfectCare Steam Iron — Doscher handheld garment steamer set
-  st6:  '/kitchenaid-stand-mixer.webp', // Uploaded: KitchenAid Artisan Stand Mixer — Cuisinart dark blender
+  st6:  '/kitchenaid-stand-mixer.webp',    // Uploaded: KitchenAid Artisan Stand Mixer — Cuisinart dark blender
+  hp4:  '/sennheiser-momentum-4.jpg',     // Uploaded: Sennheiser Momentum 4 — TWS earbuds bronze in fabric case
   rx2:  '/rolex-daytona.jpg',              // Uploaded: Rolex Cosmograph Daytona — Datejust 41 green jubilee steel
   rx7:  '/rolex-oyster-perpetual.webp',   // Uploaded: Rolex Oyster Perpetual — rose gold ruby diamond bezel
   rx4:  '/rolex-gmt-master-ii.jpg',      // Uploaded: Rolex GMT-Master II — Datejust black diamond dial jubilee
