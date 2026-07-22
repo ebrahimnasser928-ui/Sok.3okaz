@@ -2259,6 +2259,7 @@ const PINNED_IMAGES: Record<string, string> = {
   pp6:  '/patek-gondolo-5024.jpg',       // Uploaded: Patek Philippe Gondolo 5024 — blue tourbillon leather strap
   pp9:  '/patek-golden-ellipse.jpg',    // Uploaded: Patek Philippe Golden Ellipse 3738 — rose gold chronograph in box
   pp7:  '/patek-twenty4.jpg',          // Uploaded: Patek Philippe Twenty~4 4910 — steel Cubitus green dial
+  pp2:  '/patek-calatrava-5196.jpg',  // Uploaded: Patek Philippe Calatrava 5196 — annual calendar moon phase
 };
 
 export const products: Product[] = _raw.map((p) => ({
