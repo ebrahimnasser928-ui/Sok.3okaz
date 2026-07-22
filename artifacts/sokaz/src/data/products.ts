@@ -2262,6 +2262,7 @@ const PINNED_IMAGES: Record<string, string> = {
   pp2:  '/patek-calatrava-5196.jpg',  // Uploaded: Patek Philippe Calatrava 5196 — annual calendar moon phase
   pp1:  '/patek-nautilus-5711.webp',       // Uploaded: Patek Philippe Nautilus 5711 — enamel art dial Tokyo exhibition
   pp10: '/patek-annual-calendar-5396.jpg', // Uploaded: Patek Philippe Annual Calendar 5396 — black DLC Nautilus
+  pp8:  '/patek-travel-time-5224.jpg',    // Uploaded: Patek Philippe Travel Time 5224 — black Roman dial steel
 };
 
 export const products: Product[] = _raw.map((p) => ({
