@@ -2281,6 +2281,7 @@ const PINNED_IMAGES: Record<string, string> = {
   st6:  '/kitchenaid-stand-mixer.webp',    // Uploaded: KitchenAid Artisan Stand Mixer — Cuisinart dark blender
   hp4:  '/sennheiser-momentum-4.jpg',     // Uploaded: Sennheiser Momentum 4 — TWS earbuds bronze in fabric case
   hp1:  '/sony-wh1000xm5.jpg',          // Uploaded: Sony WH-1000XM5 — black over-ear noise cancelling headphones
+  hp2:  '/airpods-pro-2.jpg',          // Uploaded: Apple AirPods Pro 2 — white TWS in MagSafe charging case
   rx2:  '/rolex-daytona.jpg',              // Uploaded: Rolex Cosmograph Daytona — Datejust 41 green jubilee steel
   rx7:  '/rolex-oyster-perpetual.webp',   // Uploaded: Rolex Oyster Perpetual — rose gold ruby diamond bezel
   rx4:  '/rolex-gmt-master-ii.jpg',      // Uploaded: Rolex GMT-Master II — Datejust black diamond dial jubilee
