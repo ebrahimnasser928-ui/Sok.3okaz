@@ -1,6 +1,6 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { X, CreditCard, Banknote, MapPin, Truck, CheckCircle2 } from 'lucide-react';
+import { X, CreditCard, Banknote, MapPin, Truck, CheckCircle2, Shield, Loader2 } from 'lucide-react';
 import { useCart } from '../context/CartContext';
 import { formatCurrency } from '../lib/utils';
 
@@ -10,6 +10,7 @@ interface CheckoutModalProps {
 }
 
 type Step = 'payment-method' | 'credit-card' | 'summary' | 'success';
+type CaptchaState = 'idle' | 'verifying' | 'verified';
 
 export function CheckoutModal({ isOpen, onClose }: CheckoutModalProps) {
   const { total, subtotal, shippingFee, discount, items, clearCart } = useCart();
@@ -22,19 +23,30 @@ export function CheckoutModal({ isOpen, onClose }: CheckoutModalProps) {
   const [cvv, setCvv] = useState('');
   const [isFlipped, setIsFlipped] = useState(false);
 
+  // CAPTCHA state
+  const [captchaState, setCaptchaState] = useState<CaptchaState>('idle');
+
+  // Reset captcha when reaching summary step
+  useEffect(() => {
+    if (step === 'summary') setCaptchaState('idle');
+  }, [step]);
+
+  const handleCaptchaClick = () => {
+    if (captchaState !== 'idle') return;
+    setCaptchaState('verifying');
+    const delay = 1000 + Math.random() * 800;
+    setTimeout(() => setCaptchaState('verified'), delay);
+  };
+
   const formatCardNumber = (value: string) => {
     const v = value.replace(/\s+/g, '').replace(/[^0-9]/gi, '');
     const matches = v.match(/\d{4,16}/g);
-    const match = matches && matches[0] || '';
+    const match = (matches && matches[0]) || '';
     const parts = [];
     for (let i = 0, len = match.length; i < len; i += 4) {
       parts.push(match.substring(i, i + 4));
     }
-    if (parts.length) {
-      return parts.join(' ');
-    } else {
-      return value;
-    }
+    return parts.length ? parts.join(' ') : value;
   };
 
   const handleNext = () => {
@@ -51,6 +63,7 @@ export function CheckoutModal({ isOpen, onClose }: CheckoutModalProps) {
   const resetAndClose = () => {
     setStep('payment-method');
     setPaymentMethod('cod');
+    setCaptchaState('idle');
     onClose();
   };
 
@@ -103,6 +116,7 @@ export function CheckoutModal({ isOpen, onClose }: CheckoutModalProps) {
                           ? 'border-primary bg-primary/5 text-primary' 
                           : 'border-border bg-card text-foreground hover:border-primary/50'
                       }`}
+                      data-testid="button-payment-cod"
                     >
                       <Banknote className="w-10 h-10" />
                       <div className="text-center">
@@ -118,6 +132,7 @@ export function CheckoutModal({ isOpen, onClose }: CheckoutModalProps) {
                           ? 'border-primary bg-primary/5 text-primary' 
                           : 'border-border bg-card text-foreground hover:border-primary/50'
                       }`}
+                      data-testid="button-payment-card"
                     >
                       <CreditCard className="w-10 h-10" />
                       <div className="text-center">
@@ -177,6 +192,7 @@ export function CheckoutModal({ isOpen, onClose }: CheckoutModalProps) {
                         onFocus={() => setIsFlipped(false)}
                         className="w-full p-3 bg-muted border border-border rounded-xl focus:border-primary outline-none font-mono text-lg"
                         placeholder="0000 0000 0000 0000"
+                        data-testid="input-card-number"
                       />
                     </div>
                     <div className="flex gap-4">
@@ -188,14 +204,13 @@ export function CheckoutModal({ isOpen, onClose }: CheckoutModalProps) {
                           value={expiry}
                           onChange={(e) => {
                             let val = e.target.value.replace(/\D/g, '');
-                            if (val.length >= 3) {
-                              val = val.slice(0, 2) + '/' + val.slice(2);
-                            }
+                            if (val.length >= 3) val = val.slice(0, 2) + '/' + val.slice(2);
                             setExpiry(val);
                           }}
                           onFocus={() => setIsFlipped(false)}
                           className="w-full p-3 bg-muted border border-border rounded-xl focus:border-primary outline-none font-mono text-lg"
                           placeholder="MM/YY"
+                          data-testid="input-card-expiry"
                         />
                       </div>
                       <div className="flex-1">
@@ -209,6 +224,7 @@ export function CheckoutModal({ isOpen, onClose }: CheckoutModalProps) {
                           onBlur={() => setIsFlipped(false)}
                           className="w-full p-3 bg-muted border border-border rounded-xl focus:border-primary outline-none font-mono text-lg"
                           placeholder="123"
+                          data-testid="input-card-cvv"
                         />
                       </div>
                     </div>
@@ -287,6 +303,44 @@ export function CheckoutModal({ isOpen, onClose }: CheckoutModalProps) {
                       </div>
                     </div>
                   </div>
+
+                  {/* CAPTCHA */}
+                  <div
+                    className="border border-border rounded-2xl p-4 bg-card flex items-center justify-between cursor-pointer select-none"
+                    onClick={handleCaptchaClick}
+                    data-testid="captcha-checkbox"
+                  >
+                    <div className="flex items-center gap-4">
+                      {/* Checkbox area */}
+                      <div className="w-8 h-8 rounded-md border-2 border-border bg-background flex items-center justify-center flex-shrink-0 overflow-hidden">
+                        <AnimatePresence mode="wait">
+                          {captchaState === 'idle' && (
+                            <motion.span key="idle" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="w-5 h-5" />
+                          )}
+                          {captchaState === 'verifying' && (
+                            <motion.div key="spin" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
+                              <Loader2 className="w-5 h-5 text-primary animate-spin" />
+                            </motion.div>
+                          )}
+                          {captchaState === 'verified' && (
+                            <motion.div key="check" initial={{ scale: 0 }} animate={{ scale: 1 }} exit={{ scale: 0 }} transition={{ type: 'spring', damping: 12 }}>
+                              <CheckCircle2 className="w-6 h-6 text-primary" />
+                            </motion.div>
+                          )}
+                        </AnimatePresence>
+                      </div>
+
+                      <div className="text-right">
+                        <p className="font-cairo font-semibold text-foreground">أنا لست برنامج روبوت</p>
+                        <p className="font-outfit text-xs text-muted-foreground" dir="ltr">I'm not a robot</p>
+                      </div>
+                    </div>
+
+                    <div className="flex flex-col items-center gap-1 flex-shrink-0">
+                      <Shield className="w-8 h-8 text-muted-foreground/50" />
+                      <span className="font-outfit text-[9px] text-muted-foreground/50 text-center leading-tight">reCAPTCHA<br/>Privacy · Terms</span>
+                    </div>
+                  </div>
                 </div>
               )}
 
@@ -321,6 +375,7 @@ export function CheckoutModal({ isOpen, onClose }: CheckoutModalProps) {
                   <button 
                     onClick={resetAndClose}
                     className="mt-4 px-8 py-3 bg-primary text-primary-foreground font-bold rounded-xl hover:bg-primary/90 transition-colors w-full max-w-sm"
+                    data-testid="button-back-home"
                   >
                     <span className="font-cairo">العودة للرئيسية / Back to Home</span>
                   </button>
@@ -337,12 +392,15 @@ export function CheckoutModal({ isOpen, onClose }: CheckoutModalProps) {
                     <button 
                       onClick={resetAndClose}
                       className="flex-1 py-4 bg-card border border-border text-foreground font-bold rounded-xl hover:bg-muted transition-colors"
+                      data-testid="button-cancel-order"
                     >
                       <span className="font-cairo">تجاهل / Cancel</span>
                     </button>
                     <button 
                       onClick={handleNext}
-                      className="flex-1 py-4 bg-primary text-primary-foreground font-bold rounded-xl hover:bg-primary/90 transition-transform active:scale-[0.98] shadow-lg shadow-primary/20"
+                      disabled={captchaState !== 'verified'}
+                      className="flex-1 py-4 bg-primary text-primary-foreground font-bold rounded-xl hover:bg-primary/90 transition-transform active:scale-[0.98] shadow-lg shadow-primary/20 disabled:opacity-40 disabled:pointer-events-none disabled:cursor-not-allowed"
+                      data-testid="button-confirm-order"
                     >
                       <span className="font-cairo">تأكيد الطلب / Confirm</span>
                     </button>
@@ -352,6 +410,7 @@ export function CheckoutModal({ isOpen, onClose }: CheckoutModalProps) {
                     onClick={handleNext}
                     disabled={step === 'credit-card' && (cardNumber.length < 16 || expiry.length < 5 || cvv.length < 3)}
                     className="w-full py-4 bg-primary text-primary-foreground font-bold rounded-xl hover:bg-primary/90 transition-transform active:scale-[0.98] disabled:opacity-50 disabled:pointer-events-none"
+                    data-testid="button-checkout-continue"
                   >
                     <span className="font-cairo text-lg">متابعة / Continue</span>
                   </button>

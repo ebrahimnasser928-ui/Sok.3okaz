@@ -27,7 +27,7 @@ export function SplashScreen() {
             className="text-center"
           >
             <h1 className="text-6xl md:text-8xl font-bold font-cairo mb-4 tracking-tight drop-shadow-sm">
-              سوق عكاز يرحب بكم
+              سوق عكاظ يرحب بكم
             </h1>
             <p className="text-xl md:text-2xl font-outfit font-light tracking-widest uppercase opacity-90">
               Welcome to sok 3okaz

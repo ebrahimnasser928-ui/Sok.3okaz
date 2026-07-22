@@ -85,8 +85,8 @@ export function CartProvider({ children }: { children: ReactNode }) {
   // 10% discount if coupon is SOKAZ10
   const discount = couponCode.toUpperCase() === 'SOKAZ10' ? subtotal * 0.1 : 0;
   
-  // Shipping: 25 SAR, free if subtotal > 500
-  const shippingFee = (subtotal === 0 || subtotal > 500) ? 0 : 25;
+  // Shipping: 80 EGP, free if subtotal > 2000 EGP
+  const shippingFee = (subtotal === 0 || subtotal > 2000) ? 0 : 80;
   
   const total = subtotal - discount + shippingFee;
 

@@ -1,0 +1,55 @@
+Patch / Update Task:
+Please apply the following specific updates and enhancements to the existing codebase without resetting or breaking any current functionality:
+
+1. Interactive CAPTCHA Security Check at Checkout (CRITICAL):
+
+Standard "I'm not a robot" Widget: In the Checkout Modal (before final order confirmation), integrate a visually realistic reCAPTCHA-style security check box labeled "أنا لست برنامج روبوت" / "I'm not a robot".
+
+Interactive Check Logic:
+
+Clicking the checkbox displays a smooth spinner animation for 1-2 seconds, then converts into a green checkmark icon.
+
+The "Confirm Order" (موافق / إتمام الطلب) button remains disabled/greyed out until the security checkbox is checked.
+
+2. AI Customer Support Widget with Bottom-Right Icon & Realistic Responses:
+
+Bottom-Right Floating Icon: Place an interactive, modern AI support icon fixed at the bottom-right corner across all pages.
+
+Realistic & Contextual AI Responses:
+
+Clicking the icon opens a sleek chat window for complaints and inquiries.
+
+The AI assistant must provide highly realistic, logical, and helpful responses tailored to e-commerce scenarios in Egypt (handling order tracking, refund policies, product damage complaints, delivery delays, and payment queries).
+
+Hotline Section: Include a clear Egyptian Hotline contact banner (e.g., 19999) with operating hours within the support drawer/modal.
+
+3. Fully Functional Search Bar with Search History:
+
+Interactive Live Search: Make the search bar fully dynamic, instantly filtering products live across titles, categories, and descriptions.
+
+Search History Feature: Store recent search queries in local storage and display a "Recent Searches" (سجل البحث) dropdown upon focusing the search bar.
+
+4. Home Navigation Link:
+
+Add a clear "Home" (الرئيسية) link in both the top Navbar and inside the slide-out Hamburger Drawer Menu to instantly reset filters and return to the primary store view shown after the splash screen.
+
+5. Realistic Market Pricing & Currency (EGP):
+
+Egyptian Pound (EGP / ج.م): Display all currency in EGP (ج.م) across product cards, modals, cart, checkout, and receipts with realistic, accurate Egyptian market prices.
+
+6. Accurate Images & Product Catalog Expansion:
+
+Product Quantity: Ensure EVERY main category has at least 10 detailed products, and for categories with sub-categories, EACH sub-category must have at least 10 distinct products.
+
+Exact Image Matching: Every product MUST have a valid, high-resolution placeholder image strictly matching its item description (no missing images allowed).
+
+7. Arabic Branding Correction:
+
+Intro Splash Screen: Change the text from "سوق عكاز يرحب بكم" to "سوق عكاظ يرحب بكم".
+
+Top-Right Header Logo: Change the Arabic logo text from سوق عكاز to سوق عكاظ.
+
+(Keep the English branding sok 3okaz exactly as is).
+
+Important Constraint:
+Keep all other existing design components, Framer Motion animations, conditional sub-category routing, dynamic price math, Amazon-style checkout flow, and interactive delivery map confirmation completely intact.

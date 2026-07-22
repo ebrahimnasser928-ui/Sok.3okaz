@@ -6,9 +6,10 @@ export function cn(...inputs: ClassValue[]) {
 }
 
 export function formatCurrency(amount: number) {
-  return new Intl.NumberFormat('en-SA', {
+  return new Intl.NumberFormat('ar-EG', {
     style: 'currency',
-    currency: 'SAR',
+    currency: 'EGP',
     minimumFractionDigits: 0,
+    maximumFractionDigits: 0,
   }).format(amount);
 }

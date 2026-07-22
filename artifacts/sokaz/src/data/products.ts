@@ -110,132 +110,183 @@ export const categories: Category[] = [
 ];
 
 export const products: Product[] = [
-  // Tech - Smartphones
-  {
-    id: "p1",
-    nameAr: "آيفون 15 برو ماكس",
-    nameEn: "iPhone 15 Pro Max",
-    price: 5200,
-    rating: 4.9,
-    reviews: 1240,
-    image: "https://images.unsplash.com/photo-1696446701796-da61225697cc?w=800&q=80",
-    descriptionAr: "أحدث هواتف أبل مع معالج جبار وكاميرا استثنائية وإطار من التيتانيوم.",
-    descriptionEn: "The latest Apple smartphone with a powerful processor, exceptional camera, and titanium frame.",
-    categoryId: "tech",
-    subcategoryId: "smartphones"
-  },
-  {
-    id: "p2",
-    nameAr: "سامسونج جالكسي S24 ألترا",
-    nameEn: "Samsung Galaxy S24 Ultra",
-    price: 4800,
-    rating: 4.8,
-    reviews: 950,
-    image: "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=800&q=80",
-    descriptionAr: "شاشة مذهلة وقلم S Pen مدمج وكاميرا بدقة 200 ميجابكسل.",
-    descriptionEn: "Stunning display, built-in S Pen, and a 200MP camera.",
-    categoryId: "tech",
-    subcategoryId: "smartphones"
-  },
-  
-  // Tech - Headphones
-  {
-    id: "p3",
-    nameAr: "سوني WH-1000XM5",
-    nameEn: "Sony WH-1000XM5",
-    price: 1400,
-    rating: 4.7,
-    reviews: 820,
-    image: "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=800&q=80",
-    descriptionAr: "أفضل سماعات عزل ضوضاء في السوق مع جودة صوت استثنائية.",
-    descriptionEn: "Best noise-canceling headphones in the market with exceptional sound quality.",
-    categoryId: "tech",
-    subcategoryId: "headphones"
-  },
+  // ─── TECH › SMARTPHONES ───────────────────────────────────────────────────
+  { id: "sm1", nameAr: "آيفون 15 برو ماكس", nameEn: "iPhone 15 Pro Max", price: 42000, rating: 4.9, reviews: 1240, image: "https://images.unsplash.com/photo-1696446701796-da61225697cc?w=800&q=80", descriptionAr: "أحدث هواتف أبل مع معالج جبار وكاميرا استثنائية وإطار من التيتانيوم.", descriptionEn: "Latest Apple smartphone with powerful chip, exceptional camera, and titanium frame.", categoryId: "tech", subcategoryId: "smartphones" },
+  { id: "sm2", nameAr: "سامسونج جالكسي S24 ألترا", nameEn: "Samsung Galaxy S24 Ultra", price: 38000, rating: 4.8, reviews: 950, image: "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=800&q=80", descriptionAr: "شاشة مذهلة وقلم S Pen مدمج وكاميرا بدقة 200 ميجابكسل.", descriptionEn: "Stunning display, built-in S Pen, and 200MP camera.", categoryId: "tech", subcategoryId: "smartphones" },
+  { id: "sm3", nameAr: "آيفون 15", nameEn: "iPhone 15", price: 28000, rating: 4.7, reviews: 820, image: "https://images.unsplash.com/photo-1695048133142-1a20484429af?w=800&q=80", descriptionAr: "آيفون 15 العادي بكاميرا رائعة ومعالج A16.", descriptionEn: "iPhone 15 with great camera and A16 chip.", categoryId: "tech", subcategoryId: "smartphones" },
+  { id: "sm4", nameAr: "جوجل بيكسل 8 برو", nameEn: "Google Pixel 8 Pro", price: 26000, rating: 4.6, reviews: 430, image: "https://images.unsplash.com/photo-1598327105854-b8e04c0e1fb4?w=800&q=80", descriptionAr: "أفضل كاميرا ذكاء اصطناعي في سوق الهواتف الذكية.", descriptionEn: "Best AI camera in the smartphone market.", categoryId: "tech", subcategoryId: "smartphones" },
+  { id: "sm5", nameAr: "هواوي P60 برو", nameEn: "Huawei P60 Pro", price: 24000, rating: 4.5, reviews: 310, image: "https://images.unsplash.com/photo-1546054454-aa26e2b734c7?w=800&q=80", descriptionAr: "كاميرا بيريسكوب متطورة وتصميم فاخر.", descriptionEn: "Advanced periscope camera and luxury design.", categoryId: "tech", subcategoryId: "smartphones" },
+  { id: "sm6", nameAr: "ون بلس 12", nameEn: "OnePlus 12", price: 22000, rating: 4.5, reviews: 280, image: "https://images.unsplash.com/photo-1585298723682-7115561c51b7?w=800&q=80", descriptionAr: "أداء مذهل وشحن سريع 100 واط.", descriptionEn: "Blazing performance and 100W fast charging.", categoryId: "tech", subcategoryId: "smartphones" },
+  { id: "sm7", nameAr: "شاومي 14 ألترا", nameEn: "Xiaomi 14 Ultra", price: 30000, rating: 4.7, reviews: 390, image: "https://images.unsplash.com/photo-1574920162043-b872873f19c8?w=800&q=80", descriptionAr: "كاميرا لايكا الاحترافية بأربعة عدسات.", descriptionEn: "Professional Leica quad-camera system.", categoryId: "tech", subcategoryId: "smartphones" },
+  { id: "sm8", nameAr: "سامسونج جالكسي A55", nameEn: "Samsung Galaxy A55", price: 14000, rating: 4.3, reviews: 650, image: "https://images.unsplash.com/photo-1567581935884-3349723552ca?w=800&q=80", descriptionAr: "هاتف متوسط المدى بمزايا رائعة.", descriptionEn: "Mid-range phone with premium features.", categoryId: "tech", subcategoryId: "smartphones" },
+  { id: "sm9", nameAr: "أوبو فايند X7", nameEn: "Oppo Find X7", price: 20000, rating: 4.4, reviews: 210, image: "https://images.unsplash.com/photo-1525457710564-d5f4eeecd497?w=800&q=80", descriptionAr: "تصميم مبتكر مع شاشة منحنية ومواصفات عالية.", descriptionEn: "Innovative design with curved display and top specs.", categoryId: "tech", subcategoryId: "smartphones" },
+  { id: "sm10", nameAr: "موتورولا إيدج 50 برو", nameEn: "Motorola Edge 50 Pro", price: 12000, rating: 4.2, reviews: 180, image: "https://images.unsplash.com/photo-1519558260268-cde7e03a0b1f?w=800&q=80", descriptionAr: "هاتف ذكي قوي بسعر مناسب.", descriptionEn: "Powerful smartphone at a competitive price.", categoryId: "tech", subcategoryId: "smartphones" },
 
-  // Women - Makeup
-  {
-    id: "p4",
-    nameAr: "مجموعة مكياج شانيل",
-    nameEn: "Chanel Makeup Set",
-    price: 850,
-    rating: 4.9,
-    reviews: 310,
-    image: "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800&q=80",
-    descriptionAr: "مجموعة فاخرة تحتوي على أحمر شفاه، ماسكارا وبودرة أساس.",
-    descriptionEn: "Luxury set containing lipstick, mascara, and foundation powder.",
-    categoryId: "women",
-    subcategoryId: "makeup"
-  },
-  
-  // Watches - Rolex
-  {
-    id: "p5",
-    nameAr: "رولكس صبمارينر ديت",
-    nameEn: "Rolex Submariner Date",
-    price: 45000,
-    rating: 5.0,
-    reviews: 120,
-    image: "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=800&q=80",
-    descriptionAr: "الساعة الأيقونية للغواصين بهيكل من الفولاذ المقاوم للصدأ.",
-    descriptionEn: "The iconic diver's watch with a stainless steel case.",
-    categoryId: "watches",
-    subcategoryId: "rolex"
-  },
+  // ─── TECH › HEADPHONES ────────────────────────────────────────────────────
+  { id: "hp1", nameAr: "سوني WH-1000XM5", nameEn: "Sony WH-1000XM5", price: 7500, rating: 4.9, reviews: 820, image: "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=800&q=80", descriptionAr: "أفضل سماعات عزل ضوضاء بجودة صوت استثنائية.", descriptionEn: "Best noise-canceling headphones with exceptional sound.", categoryId: "tech", subcategoryId: "headphones" },
+  { id: "hp2", nameAr: "آبل إيرpods برو 2", nameEn: "Apple AirPods Pro 2", price: 6500, rating: 4.8, reviews: 1120, image: "https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?w=800&q=80", descriptionAr: "صوت نقي وعزل ضوضاء فعال مع تصميم مدمج.", descriptionEn: "Pure sound, effective noise cancellation, compact design.", categoryId: "tech", subcategoryId: "headphones" },
+  { id: "hp3", nameAr: "بوز كويت كومفورت 45", nameEn: "Bose QuietComfort 45", price: 8000, rating: 4.7, reviews: 630, image: "https://images.unsplash.com/photo-1546435770-a3e736854e8e?w=800&q=80", descriptionAr: "راحة فائقة وعزل ضوضاء أسطوري من بوز.", descriptionEn: "Supreme comfort and legendary Bose noise isolation.", categoryId: "tech", subcategoryId: "headphones" },
+  { id: "hp4", nameAr: "سينهايزر مومنتوم 4", nameEn: "Sennheiser Momentum 4", price: 9500, rating: 4.7, reviews: 410, image: "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&q=80", descriptionAr: "جودة صوت ألمانية استثنائية بتصميم فاخر.", descriptionEn: "Exceptional German sound quality with luxury design.", categoryId: "tech", subcategoryId: "headphones" },
+  { id: "hp5", nameAr: "بيتس ستوديو برو", nameEn: "Beats Studio Pro", price: 5500, rating: 4.5, reviews: 500, image: "https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=800&q=80", descriptionAr: "صوت قوي وباس عميق مع تصميم أنيق.", descriptionEn: "Powerful sound and deep bass with sleek design.", categoryId: "tech", subcategoryId: "headphones" },
+  { id: "hp6", nameAr: "سوني WF-1000XM5", nameEn: "Sony WF-1000XM5", price: 5000, rating: 4.8, reviews: 760, image: "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=800&q=80", descriptionAr: "سماعات لاسلكية صغيرة بعزل ضوضاء رائد.", descriptionEn: "Compact wireless earbuds with industry-leading noise cancellation.", categoryId: "tech", subcategoryId: "headphones" },
+  { id: "hp7", nameAr: "JBL تور برو 2", nameEn: "JBL Tour Pro 2", price: 3500, rating: 4.4, reviews: 340, image: "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&q=80", descriptionAr: "علبة شحن ذكية مع شاشة لمس وجودة صوت ممتازة.", descriptionEn: "Smart charging case with touchscreen and excellent sound.", categoryId: "tech", subcategoryId: "headphones" },
+  { id: "hp8", nameAr: "بانج آند أولوفسن H95", nameEn: "Bang & Olufsen H95", price: 18000, rating: 4.9, reviews: 120, image: "https://images.unsplash.com/photo-1524678606370-a47ad25cb82a?w=800&q=80", descriptionAr: "تحفة فنية صوتية بمواد ألومنيوم وجلد طبيعي.", descriptionEn: "Audio masterpiece with aluminum and genuine leather.", categoryId: "tech", subcategoryId: "headphones" },
+  { id: "hp9", nameAr: "مارشال مونيتور III", nameEn: "Marshall Monitor III", price: 4500, rating: 4.5, reviews: 280, image: "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&q=80", descriptionAr: "صوت روك أصيل بتصميم كلاسيكي مميز.", descriptionEn: "Authentic rock sound with distinctive classic design.", categoryId: "tech", subcategoryId: "headphones" },
+  { id: "hp10", nameAr: "جابرا إيفولف 2 85", nameEn: "Jabra Evolve2 85", price: 7000, rating: 4.6, reviews: 195, image: "https://images.unsplash.com/photo-1546435770-a3e736854e8e?w=800&q=80", descriptionAr: "سماعات مكتبية احترافية مع أداء ANC متفوق.", descriptionEn: "Professional office headset with superior ANC performance.", categoryId: "tech", subcategoryId: "headphones" },
 
-  // Antiques
-  {
-    id: "p6",
-    nameAr: "مزهرية عتيقة من القرن الثامن عشر",
-    nameEn: "18th Century Antique Vase",
-    price: 12500,
-    rating: 4.5,
-    reviews: 15,
-    image: "https://images.unsplash.com/photo-1600378952404-58356965d1dd?w=800&q=80",
-    descriptionAr: "قطعة فنية نادرة بحالة ممتازة تناسب القصور.",
-    descriptionEn: "A rare artistic piece in excellent condition suitable for palaces.",
-    categoryId: "antiques"
-  },
-  
-  // Clothes
-  {
-    id: "p7",
-    nameAr: "فستان سهرة فاخر",
-    nameEn: "Luxury Evening Gown",
-    price: 3200,
-    rating: 4.8,
-    reviews: 65,
-    image: "https://images.unsplash.com/photo-1566160983750-f80e64ff47aa?w=800&q=80",
-    descriptionAr: "فستان أنيق بتفاصيل يدوية راقية.",
-    descriptionEn: "Elegant gown with fine handmade details.",
-    categoryId: "clothes"
-  },
-  
-  // Grocery
-  {
-    id: "p8",
-    nameAr: "سلة فواكه استوائية",
-    nameEn: "Tropical Fruit Basket",
-    price: 150,
-    rating: 4.6,
-    reviews: 420,
-    image: "https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=800&q=80",
-    descriptionAr: "مجموعة منتقاة من الفواكه الاستوائية الطازجة.",
-    descriptionEn: "A handpicked selection of fresh tropical fruits.",
-    categoryId: "grocery"
-  },
-  
-  // Wine
-  {
-    id: "p9",
-    nameAr: "نبيذ أحمر معتق شاتو 2010",
-    nameEn: "Vintage Red Wine Chateau 2010",
-    price: 450,
-    rating: 4.9,
-    reviews: 210,
-    image: "https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=800&q=80",
-    descriptionAr: "نبيذ أحمر فاخر ذو مذاق غني.",
-    descriptionEn: "Luxury red wine with a rich taste.",
-    categoryId: "wine"
-  }
+  // ─── TECH › SMARTWATCHES ──────────────────────────────────────────────────
+  { id: "sw1", nameAr: "آبل ووتش سيريس 9", nameEn: "Apple Watch Series 9", price: 12000, rating: 4.8, reviews: 940, image: "https://images.unsplash.com/photo-1551816230-ef5deaed4a26?w=800&q=80", descriptionAr: "أذكى ساعة ذكية بميزات صحية متقدمة.", descriptionEn: "Smartest watch with advanced health features.", categoryId: "tech", subcategoryId: "smartwatches" },
+  { id: "sw2", nameAr: "سامسونج جالكسي ووتش 7", nameEn: "Samsung Galaxy Watch 7", price: 8000, rating: 4.6, reviews: 560, image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80", descriptionAr: "ساعة ذكية بمتابعة صحية شاملة وبطارية ممتدة.", descriptionEn: "Smart watch with comprehensive health tracking and extended battery.", categoryId: "tech", subcategoryId: "smartwatches" },
+  { id: "sw3", nameAr: "جارمن فينكس 8", nameEn: "Garmin Fenix 8", price: 22000, rating: 4.9, reviews: 320, image: "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=800&q=80", descriptionAr: "ساعة الرياضيين المحترفين بمتابعة شاملة وتصميم متين.", descriptionEn: "Professional athletes watch with comprehensive tracking.", categoryId: "tech", subcategoryId: "smartwatches" },
+  { id: "sw4", nameAr: "آبل ووتش ألترا 2", nameEn: "Apple Watch Ultra 2", price: 20000, rating: 4.9, reviews: 410, image: "https://images.unsplash.com/photo-1434494878577-86c23bcb06b9?w=800&q=80", descriptionAr: "الساعة الأقوى من آبل للمغامرين والرياضيين.", descriptionEn: "Apple's most rugged watch for adventurers and athletes.", categoryId: "tech", subcategoryId: "smartwatches" },
+  { id: "sw5", nameAr: "هواوي ووتش GT 4", nameEn: "Huawei Watch GT 4", price: 4500, rating: 4.4, reviews: 380, image: "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=800&q=80", descriptionAr: "بطارية تدوم أسبوعين مع تتبع لياقة بدنية متكامل.", descriptionEn: "Two-week battery with integrated fitness tracking.", categoryId: "tech", subcategoryId: "smartwatches" },
+  { id: "sw6", nameAr: "أمازفيت GTR 4", nameEn: "Amazfit GTR 4", price: 3000, rating: 4.3, reviews: 290, image: "https://images.unsplash.com/photo-1622017911841-393419c85f79?w=800&q=80", descriptionAr: "ساعة ذكية بخصائص غنية وسعر مميز.", descriptionEn: "Feature-rich smartwatch at a great price.", categoryId: "tech", subcategoryId: "smartwatches" },
+  { id: "sw7", nameAr: "جوجل بيكسل ووتش 2", nameEn: "Google Pixel Watch 2", price: 7000, rating: 4.5, reviews: 230, image: "https://images.unsplash.com/photo-1617625802912-cde586faf749?w=800&q=80", descriptionAr: "ساعة ذكية مع فيت بيت متكامل ونظام أندرويد.", descriptionEn: "Smart watch with integrated Fitbit and Android.", categoryId: "tech", subcategoryId: "smartwatches" },
+  { id: "sw8", nameAr: "فيتبيت سينس 3", nameEn: "Fitbit Sense 3", price: 5500, rating: 4.3, reviews: 420, image: "https://images.unsplash.com/photo-1616348436168-de43ad0db179?w=800&q=80", descriptionAr: "ساعة صحية متخصصة بمتابعة التوتر والقلب.", descriptionEn: "Health-focused watch with stress and heart monitoring.", categoryId: "tech", subcategoryId: "smartwatches" },
+  { id: "sw9", nameAr: "سامسونج جالكسي ووتش FE", nameEn: "Samsung Galaxy Watch FE", price: 4000, rating: 4.2, reviews: 310, image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80", descriptionAr: "ساعة جالكسي بخصائص جوهرية بسعر اقتصادي.", descriptionEn: "Galaxy watch with core features at an affordable price.", categoryId: "tech", subcategoryId: "smartwatches" },
+  { id: "sw10", nameAr: "ويذينجز سكان ووتش 2", nameEn: "Withings ScanWatch 2", price: 6500, rating: 4.6, reviews: 175, image: "https://images.unsplash.com/photo-1551816230-ef5deaed4a26?w=800&q=80", descriptionAr: "ساعة هجينة بأناقة كلاسيكية ومتابعة صحية ECG.", descriptionEn: "Hybrid watch with classic elegance and ECG health tracking.", categoryId: "tech", subcategoryId: "smartwatches" },
+
+  // ─── WOMEN › MAKEUP ───────────────────────────────────────────────────────
+  { id: "mk1", nameAr: "مجموعة مكياج شانيل كاملة", nameEn: "Chanel Complete Makeup Set", price: 8500, rating: 4.9, reviews: 310, image: "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800&q=80", descriptionAr: "مجموعة فاخرة تحتوي على أحمر شفاه وماسكارا وبودرة أساس.", descriptionEn: "Luxury set with lipstick, mascara and foundation.", categoryId: "women", subcategoryId: "makeup" },
+  { id: "mk2", nameAr: "طقم مكياج ديور الفاخر", nameEn: "Dior Beauty Luxury Kit", price: 9000, rating: 4.8, reviews: 240, image: "https://images.unsplash.com/photo-1631214524020-3c69171ec1f1?w=800&q=80", descriptionAr: "مجموعة ديور الكاملة للعيون والشفاه والبشرة.", descriptionEn: "Complete Dior set for eyes, lips and skin.", categoryId: "women", subcategoryId: "makeup" },
+  { id: "mk3", nameAr: "مجموعة MAC للمكياج", nameEn: "MAC Cosmetics Collection", price: 4500, rating: 4.7, reviews: 580, image: "https://images.unsplash.com/photo-1522335155562-b9e38e6d1945?w=800&q=80", descriptionAr: "أساسيات المكياج الاحترافي من MAC.", descriptionEn: "Professional makeup essentials from MAC.", categoryId: "women", subcategoryId: "makeup" },
+  { id: "mk4", nameAr: "باليت أوربان ديكاي", nameEn: "Urban Decay Palette", price: 3200, rating: 4.6, reviews: 420, image: "https://images.unsplash.com/photo-1512207736890-6ffed8a84e8d?w=800&q=80", descriptionAr: "باليت ظلال عيون بألوان جريئة وثبات طويل.", descriptionEn: "Bold eyeshadow palette with long-lasting colors.", categoryId: "women", subcategoryId: "makeup" },
+  { id: "mk5", nameAr: "طقم شارلوت تيلبوري", nameEn: "Charlotte Tilbury Kit", price: 6000, rating: 4.8, reviews: 290, image: "https://images.unsplash.com/photo-1599305090598-fe179d501227?w=800&q=80", descriptionAr: "مجموعة المكياج الهوليودي الشهيرة.", descriptionEn: "The famous Hollywood glamour makeup collection.", categoryId: "women", subcategoryId: "makeup" },
+  { id: "mk6", nameAr: "طقم NARS الكامل", nameEn: "NARS Complete Set", price: 3800, rating: 4.5, reviews: 350, image: "https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?w=800&q=80", descriptionAr: "تشكيلة كاملة من أساس وبلاشر وظلال NARS.", descriptionEn: "Complete collection of NARS foundation, blush and shadows.", categoryId: "women", subcategoryId: "makeup" },
+  { id: "mk7", nameAr: "مجموعة أناستازيا بيفرلي هيلز", nameEn: "Anastasia Beverly Hills Set", price: 2500, rating: 4.4, reviews: 480, image: "https://images.unsplash.com/photo-1567721913486-6585f069b332?w=800&q=80", descriptionAr: "أفضل منتجات الحواجب والكونتور في السوق.", descriptionEn: "Best brow and contour products on the market.", categoryId: "women", subcategoryId: "makeup" },
+  { id: "mk8", nameAr: "مجموعة فينتي بيوتي", nameEn: "Fenty Beauty Collection", price: 4000, rating: 4.7, reviews: 690, image: "https://images.unsplash.com/photo-1631214524020-3c69171ec1f1?w=800&q=80", descriptionAr: "مجموعة شاملة بألوان متعددة تناسب جميع أنواع البشرة.", descriptionEn: "Inclusive collection for all skin tones.", categoryId: "women", subcategoryId: "makeup" },
+  { id: "mk9", nameAr: "طقم لورا مرسييه", nameEn: "Laura Mercier Set", price: 5500, rating: 4.6, reviews: 210, image: "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&q=80", descriptionAr: "أساس طبيعي مثالي مع بودرة فينيش الشهيرة.", descriptionEn: "Perfect natural foundation with iconic finishing powder.", categoryId: "women", subcategoryId: "makeup" },
+  { id: "mk10", nameAr: "مجموعة إيف سان لوران", nameEn: "Yves Saint Laurent Beauty", price: 7500, rating: 4.8, reviews: 160, image: "https://images.unsplash.com/photo-1594938298603-c8148f4851a5?w=800&q=80", descriptionAr: "الأناقة الباريسية في طقم مكياج فاخر.", descriptionEn: "Parisian elegance in a luxury makeup set.", categoryId: "women", subcategoryId: "makeup" },
+
+  // ─── WOMEN › BAGS ─────────────────────────────────────────────────────────
+  { id: "bg1", nameAr: "لويس فيتون نيفرفول MM", nameEn: "Louis Vuitton Neverfull MM", price: 85000, rating: 4.9, reviews: 380, image: "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800&q=80", descriptionAr: "الحقيبة الأيقونية الأكثر مبيعاً من لويس فيتون.", descriptionEn: "Louis Vuitton's best-selling iconic tote.", categoryId: "women", subcategoryId: "bags" },
+  { id: "bg2", nameAr: "شانيل كلاسيك فلاب", nameEn: "Chanel Classic Flap", price: 150000, rating: 5.0, reviews: 210, image: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800&q=80", descriptionAr: "أيقونة الأناقة الأبدية من دار شانيل.", descriptionEn: "The timeless elegance icon from Chanel.", categoryId: "women", subcategoryId: "bags" },
+  { id: "bg3", nameAr: "جوتشي GG مارمونت", nameEn: "Gucci GG Marmont", price: 55000, rating: 4.7, reviews: 290, image: "https://images.unsplash.com/photo-1584916201218-f4242ceb4809?w=800&q=80", descriptionAr: "تصميم مبدع مع الشعار الذهبي المميز من جوتشي.", descriptionEn: "Creative design with Gucci's distinctive golden logo.", categoryId: "women", subcategoryId: "bags" },
+  { id: "bg4", nameAr: "برادا صفيانو", nameEn: "Prada Saffiano Bag", price: 45000, rating: 4.7, reviews: 190, image: "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?w=800&q=80", descriptionAr: "جلد صفيانو المميز مع تصميم عملي أنيق.", descriptionEn: "Distinctive Saffiano leather with elegant practical design.", categoryId: "women", subcategoryId: "bags" },
+  { id: "bg5", nameAr: "ديور ليدي ديور", nameEn: "Dior Lady Dior", price: 120000, rating: 4.9, reviews: 150, image: "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=800&q=80", descriptionAr: "حقيبة الأميرة داي الأسطورية بتصميم خالد.", descriptionEn: "Princess Di's legendary bag with timeless design.", categoryId: "women", subcategoryId: "bags" },
+  { id: "bg6", nameAr: "كوتش تابي", nameEn: "Coach Tabby Bag", price: 18000, rating: 4.5, reviews: 420, image: "https://images.unsplash.com/photo-1594938298603-c8148f4851a5?w=800&q=80", descriptionAr: "حقيبة كوتش العصرية بتصميم نافذة مميز.", descriptionEn: "Modern Coach bag with distinctive pillow design.", categoryId: "women", subcategoryId: "bags" },
+  { id: "bg7", nameAr: "مايكل كورس جيت سيت", nameEn: "Michael Kors Jet Set", price: 12000, rating: 4.4, reviews: 560, image: "https://images.unsplash.com/photo-1575032617751-6ddec2089882?w=800&q=80", descriptionAr: "حقيبة يد عملية بتوقيع مايكل كورس.", descriptionEn: "Practical handbag with Michael Kors signature.", categoryId: "women", subcategoryId: "bags" },
+  { id: "bg8", nameAr: "كيت سبيد نيو يورك", nameEn: "Kate Spade New York", price: 9500, rating: 4.4, reviews: 390, image: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&q=80", descriptionAr: "حقيبة مرحة وأنيقة بألوان زاهية من كيت سبيد.", descriptionEn: "Playful and elegant bag with vibrant colors.", categoryId: "women", subcategoryId: "bags" },
+  { id: "bg9", nameAr: "بربري لولا باج", nameEn: "Burberry Lola Bag", price: 35000, rating: 4.6, reviews: 180, image: "https://images.unsplash.com/photo-1559563458-527698bf5295?w=800&q=80", descriptionAr: "مزيج التراث البريطاني والأناقة المعاصرة.", descriptionEn: "British heritage meets contemporary elegance.", categoryId: "women", subcategoryId: "bags" },
+  { id: "bg10", nameAr: "فالنتينو روكستد", nameEn: "Valentino Rockstud Bag", price: 60000, rating: 4.8, reviews: 130, image: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800&q=80", descriptionAr: "الأناقة الإيطالية مع المسامير الأيقونية.", descriptionEn: "Italian elegance with iconic studs.", categoryId: "women", subcategoryId: "bags" },
+
+  // ─── WATCHES › ROLEX ──────────────────────────────────────────────────────
+  { id: "rx1", nameAr: "رولكس صبمارينر ديت", nameEn: "Rolex Submariner Date", price: 450000, rating: 5.0, reviews: 120, image: "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=800&q=80", descriptionAr: "الساعة الأيقونية للغواصين بهيكل فولاذ.", descriptionEn: "Iconic diver's watch with stainless steel case.", categoryId: "watches", subcategoryId: "rolex" },
+  { id: "rx2", nameAr: "رولكس دايتونا", nameEn: "Rolex Daytona", price: 680000, rating: 5.0, reviews: 90, image: "https://images.unsplash.com/photo-1587836374828-4dbafa94cf0e?w=800&q=80", descriptionAr: "ساعة السباقات الأسطورية بتصميم ابيض لا مثيل له.", descriptionEn: "Legendary racing chronograph with unmatched design.", categoryId: "watches", subcategoryId: "rolex" },
+  { id: "rx3", nameAr: "رولكس ديتجست", nameEn: "Rolex Datejust 41", price: 320000, rating: 4.9, reviews: 150, image: "https://images.unsplash.com/photo-1543073326-3c44c2f5c9e3?w=800&q=80", descriptionAr: "الكلاسيكية المطلقة من رولكس بعقارب فلوتد.", descriptionEn: "Absolute classic from Rolex with fluted bezel.", categoryId: "watches", subcategoryId: "rolex" },
+  { id: "rx4", nameAr: "رولكس GMT ماستر II", nameEn: "Rolex GMT-Master II", price: 520000, rating: 4.9, reviews: 110, image: "https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=800&q=80", descriptionAr: "ساعة المسافرين الأسطورية باللون الأحمر والأزرق.", descriptionEn: "Legendary traveler's watch in red and blue.", categoryId: "watches", subcategoryId: "rolex" },
+  { id: "rx5", nameAr: "رولكس إكسبلورر II", nameEn: "Rolex Explorer II", price: 380000, rating: 4.8, reviews: 85, image: "https://images.unsplash.com/photo-1509048191080-d2984bad6ae5?w=800&q=80", descriptionAr: "ساعة المستكشفين الشجعان بعقرب ساعة إضافي.", descriptionEn: "Bold explorer's watch with additional hour hand.", categoryId: "watches", subcategoryId: "rolex" },
+  { id: "rx6", nameAr: "رولكس سي ديولر", nameEn: "Rolex Sea-Dweller", price: 480000, rating: 4.9, reviews: 75, image: "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=800&q=80", descriptionAr: "مقاومة مياه حتى 1220 متراً للغواصين المحترفين.", descriptionEn: "Water resistance to 1,220m for professional divers.", categoryId: "watches", subcategoryId: "rolex" },
+  { id: "rx7", nameAr: "رولكس أوبستر بيربيتيول", nameEn: "Rolex Oyster Perpetual", price: 250000, rating: 4.8, reviews: 130, image: "https://images.unsplash.com/photo-1541123437800-1bb1317badc2?w=800&q=80", descriptionAr: "البساطة المطلقة في أنقى صورها من رولكس.", descriptionEn: "Absolute simplicity in its purest form from Rolex.", categoryId: "watches", subcategoryId: "rolex" },
+  { id: "rx8", nameAr: "رولكس إير كينج", nameEn: "Rolex Air-King", price: 280000, rating: 4.8, reviews: 95, image: "https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=800&q=80", descriptionAr: "ساعة الطيارين الأصيلة بتصميم نظيف وعصري.", descriptionEn: "Authentic pilot's watch with clean modern design.", categoryId: "watches", subcategoryId: "rolex" },
+  { id: "rx9", nameAr: "رولكس داي ديت", nameEn: "Rolex Day-Date", price: 850000, rating: 5.0, reviews: 60, image: "https://images.unsplash.com/photo-1587836374828-4dbafa94cf0e?w=800&q=80", descriptionAr: "رئيس الرؤساء من رولكس بالذهب عيار 18.", descriptionEn: "The President's watch in 18k gold.", categoryId: "watches", subcategoryId: "rolex" },
+  { id: "rx10", nameAr: "رولكس ميلجوس", nameEn: "Rolex Milgauss", price: 350000, rating: 4.8, reviews: 70, image: "https://images.unsplash.com/photo-1543073326-3c44c2f5c9e3?w=800&q=80", descriptionAr: "مقاومة للمجالات المغناطيسية القوية للعلماء.", descriptionEn: "Magnetic field resistance for scientists.", categoryId: "watches", subcategoryId: "rolex" },
+
+  // ─── WATCHES › PATEK PHILIPPE ─────────────────────────────────────────────
+  { id: "pp1", nameAr: "باتيك فيليب نوتيلوس", nameEn: "Patek Philippe Nautilus", price: 2500000, rating: 5.0, reviews: 45, image: "https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=800&q=80", descriptionAr: "أندر وأثمن ساعات العالم بتصميم مميز.", descriptionEn: "The world's rarest and most valuable sports watch.", categoryId: "watches", subcategoryId: "patek" },
+  { id: "pp2", nameAr: "باتيك فيليب كالاتراف", nameEn: "Patek Philippe Calatrava", price: 950000, rating: 4.9, reviews: 38, image: "https://images.unsplash.com/photo-1511370235399-934b08f75e46?w=800&q=80", descriptionAr: "التعريف المطلق لساعة الدريس فاخرة.", descriptionEn: "The absolute definition of a luxury dress watch.", categoryId: "watches", subcategoryId: "patek" },
+  { id: "pp3", nameAr: "باتيك فيليب أكوانوت", nameEn: "Patek Philippe Aquanaut", price: 1200000, rating: 4.9, reviews: 32, image: "https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=800&q=80", descriptionAr: "الرياضية الفاخرة من باتيك بتصميم مبتكر.", descriptionEn: "Patek's luxury sports watch with innovative design.", categoryId: "watches", subcategoryId: "patek" },
+  { id: "pp4", nameAr: "باتيك فيليب كومبليكيشنز", nameEn: "Patek Philippe Complications", price: 1500000, rating: 5.0, reviews: 28, image: "https://images.unsplash.com/photo-1511370235399-934b08f75e46?w=800&q=80", descriptionAr: "تعقيدات ساعاتية استثنائية في هيكل أنيق.", descriptionEn: "Exceptional watch complications in an elegant case.", categoryId: "watches", subcategoryId: "patek" },
+  { id: "pp5", nameAr: "باتيك فيليب غراند كومبليكيشن", nameEn: "Patek Philippe Grand Complication", price: 5000000, rating: 5.0, reviews: 12, image: "https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=800&q=80", descriptionAr: "قمة صناعة الساعات العالمية.", descriptionEn: "The pinnacle of global watchmaking.", categoryId: "watches", subcategoryId: "patek" },
+  { id: "pp6", nameAr: "باتيك فيليب تروفيل", nameEn: "Patek Philippe Gondolo", price: 800000, rating: 4.8, reviews: 22, image: "https://images.unsplash.com/photo-1511370235399-934b08f75e46?w=800&q=80", descriptionAr: "تصميم مستطيل أنيق من مجموعة الغوندولو.", descriptionEn: "Elegant rectangular design from Gondolo collection.", categoryId: "watches", subcategoryId: "patek" },
+  { id: "pp7", nameAr: "باتيك فيليب تويني فور", nameEn: "Patek Philippe Twenty~4", price: 650000, rating: 4.8, reviews: 35, image: "https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=800&q=80", descriptionAr: "ساعة المرأة الأنيقة من باتيك فيليب.", descriptionEn: "Patek Philippe's elegant women's watch.", categoryId: "watches", subcategoryId: "patek" },
+  { id: "pp8", nameAr: "باتيك فيليب تيم ترافيل", nameEn: "Patek Philippe Travel Time", price: 1800000, rating: 4.9, reviews: 18, image: "https://images.unsplash.com/photo-1511370235399-934b08f75e46?w=800&q=80", descriptionAr: "ميزة التوقيتين في تصميم باتيك الكلاسيكي.", descriptionEn: "Dual-timezone complication in classic Patek design.", categoryId: "watches", subcategoryId: "patek" },
+  { id: "pp9", nameAr: "باتيك فيليب إليبس", nameEn: "Patek Philippe Golden Ellipse", price: 750000, rating: 4.9, reviews: 24, image: "https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=800&q=80", descriptionAr: "النسب الذهبية المثالية في هيكل إهليجي.", descriptionEn: "Perfect golden ratio in an elliptical case.", categoryId: "watches", subcategoryId: "patek" },
+  { id: "pp10", nameAr: "باتيك فيليب تقويم سنوي", nameEn: "Patek Philippe Annual Calendar", price: 2200000, rating: 5.0, reviews: 15, image: "https://images.unsplash.com/photo-1511370235399-934b08f75e46?w=800&q=80", descriptionAr: "تقويم سنوي ذكي يتعرف على الأشهر القصيرة.", descriptionEn: "Smart annual calendar recognizing short months.", categoryId: "watches", subcategoryId: "patek" },
+
+  // ─── WATCHES › CASIO ──────────────────────────────────────────────────────
+  { id: "cs1", nameAr: "كاسيو G-Shock GW-M5610", nameEn: "Casio G-Shock GW-M5610", price: 3500, rating: 4.7, reviews: 890, image: "https://images.unsplash.com/photo-1509048191080-d2984bad6ae5?w=800&q=80", descriptionAr: "الجي شوك الأصلي بمتانة لا تتكسر وبطارية شمسية.", descriptionEn: "Original G-Shock with unbreakable toughness and solar battery.", categoryId: "watches", subcategoryId: "casio" },
+  { id: "cs2", nameAr: "كاسيو إيدفيس EQB-1100", nameEn: "Casio Edifice EQB-1100", price: 5000, rating: 4.5, reviews: 340, image: "https://images.unsplash.com/photo-1548171916-c8fd6d4f1adb?w=800&q=80", descriptionAr: "ساعة سباقات ذكية بتقنية بلوتوث.", descriptionEn: "Smart racing watch with Bluetooth technology.", categoryId: "watches", subcategoryId: "casio" },
+  { id: "cs3", nameAr: "كاسيو برو تريك PRW-3500", nameEn: "Casio Pro Trek PRW-3500", price: 4500, rating: 4.6, reviews: 270, image: "https://images.unsplash.com/photo-1504707748692-419802cf939d?w=800&q=80", descriptionAr: "ساعة الطبيعة الشاملة بمستشعرات ثلاثية.", descriptionEn: "All-nature watch with triple sensors.", categoryId: "watches", subcategoryId: "casio" },
+  { id: "cs4", nameAr: "كاسيو G-Shock GA-2100", nameEn: "Casio G-Shock GA-2100", price: 2800, rating: 4.6, reviews: 720, image: "https://images.unsplash.com/photo-1509048191080-d2984bad6ae5?w=800&q=80", descriptionAr: "جي شوك سليم بتصميم كاجوال مبتكر.", descriptionEn: "Slim G-Shock with innovative casual design.", categoryId: "watches", subcategoryId: "casio" },
+  { id: "cs5", nameAr: "كاسيو G-Shock GM-B2100", nameEn: "Casio G-Shock GM-B2100", price: 4200, rating: 4.7, reviews: 410, image: "https://images.unsplash.com/photo-1541123437800-1bb1317badc2?w=800&q=80", descriptionAr: "جي شوك فلزي بتصميم رفيع وخلية شمسية.", descriptionEn: "Metal G-Shock with slim design and solar cell.", categoryId: "watches", subcategoryId: "casio" },
+  { id: "cs6", nameAr: "كاسيو أوشياناس OCW-S6000", nameEn: "Casio Oceanus OCW-S6000", price: 12000, rating: 4.8, reviews: 130, image: "https://images.unsplash.com/photo-1548171916-c8fd6d4f1adb?w=800&q=80", descriptionAr: "الساعة التيتانيوم الرفيعة بتقنية الموجات الراديوية.", descriptionEn: "Ultra-thin titanium watch with radio wave technology.", categoryId: "watches", subcategoryId: "casio" },
+  { id: "cs7", nameAr: "كاسيو فينتيج A168WA", nameEn: "Casio Vintage A168WA", price: 1200, rating: 4.5, reviews: 1100, image: "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800&q=80", descriptionAr: "الكلاسيكية الرقمية الأيقونية بعودة قوية.", descriptionEn: "Iconic digital classic making a strong comeback.", categoryId: "watches", subcategoryId: "casio" },
+  { id: "cs8", nameAr: "كاسيو G-Shock GBD-H2000", nameEn: "Casio G-Shock GBD-H2000", price: 6500, rating: 4.6, reviews: 230, image: "https://images.unsplash.com/photo-1509048191080-d2984bad6ae5?w=800&q=80", descriptionAr: "جي شوك رياضي بمتابعة صحية متكاملة.", descriptionEn: "Sports G-Shock with integrated health monitoring.", categoryId: "watches", subcategoryId: "casio" },
+  { id: "cs9", nameAr: "كاسيو ويف سبتور WVA", nameEn: "Casio Wave Ceptor WVA", price: 3800, rating: 4.4, reviews: 180, image: "https://images.unsplash.com/photo-1548171916-c8fd6d4f1adb?w=800&q=80", descriptionAr: "ضبط تلقائي للوقت عبر الإشارة الراديوية.", descriptionEn: "Automatic time sync via radio signal.", categoryId: "watches", subcategoryId: "casio" },
+  { id: "cs10", nameAr: "كاسيو MTP-V005", nameEn: "Casio MTP-V005", price: 850, rating: 4.2, reviews: 560, image: "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800&q=80", descriptionAr: "ساعة أنالوج بسيطة وموثوقة بأفضل سعر.", descriptionEn: "Simple and reliable analog watch at the best price.", categoryId: "watches", subcategoryId: "casio" },
+
+  // ─── SERVANTS › MALE ──────────────────────────────────────────────────────
+  { id: "ms1", nameAr: "خادم منزلي محترف - إثيوبيا", nameEn: "Professional Housekeeper - Ethiopia", price: 4500, rating: 4.6, reviews: 85, image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=800&q=80", descriptionAr: "خادم منزلي مدرب يتقن جميع أعمال المنزل.", descriptionEn: "Trained housekeeper proficient in all household tasks.", categoryId: "servants", subcategoryId: "male" },
+  { id: "ms2", nameAr: "سائق خاص - الفلبين", nameEn: "Private Driver - Philippines", price: 5500, rating: 4.7, reviews: 120, image: "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=800&q=80", descriptionAr: "سائق محترف بخبرة 5 سنوات وسجل قيادة نظيف.", descriptionEn: "Professional driver with 5 years experience and clean record.", categoryId: "servants", subcategoryId: "male" },
+  { id: "ms3", nameAr: "طباخ خاص - بنغلاديش", nameEn: "Private Chef - Bangladesh", price: 6000, rating: 4.5, reviews: 68, image: "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=800&q=80", descriptionAr: "طباخ محترف يتقن المطبخ العربي والآسيوي.", descriptionEn: "Professional chef specializing in Arabic and Asian cuisine.", categoryId: "servants", subcategoryId: "male" },
+  { id: "ms4", nameAr: "حارس أمن - السودان", nameEn: "Security Guard - Sudan", price: 4000, rating: 4.4, reviews: 95, image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80", descriptionAr: "حارس مدرب ولياق بدني ممتاز وخبرة أمنية.", descriptionEn: "Trained guard with excellent fitness and security experience.", categoryId: "servants", subcategoryId: "male" },
+  { id: "ms5", nameAr: "مدير منزل - الهند", nameEn: "Home Manager - India", price: 8500, rating: 4.8, reviews: 52, image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=800&q=80", descriptionAr: "مدير منزل متكامل يتابع جميع شؤون المنزل.", descriptionEn: "Complete home manager overseeing all household affairs.", categoryId: "servants", subcategoryId: "male" },
+  { id: "ms6", nameAr: "مربي أطفال ذكور - نيبال", nameEn: "Male Nanny - Nepal", price: 4800, rating: 4.5, reviews: 74, image: "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80", descriptionAr: "مربي أطفال مؤهل بخبرة في التعليم المبكر.", descriptionEn: "Qualified childcare provider with early education experience.", categoryId: "servants", subcategoryId: "male" },
+  { id: "ms7", nameAr: "عامل حديقة - سريلانكا", nameEn: "Gardener - Sri Lanka", price: 3500, rating: 4.3, reviews: 110, image: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=800&q=80", descriptionAr: "متخصص في تنسيق الحدائق والعناية بالنباتات.", descriptionEn: "Specialist in garden design and plant care.", categoryId: "servants", subcategoryId: "male" },
+  { id: "ms8", nameAr: "خادم شخصي - أوغندا", nameEn: "Personal Butler - Uganda", price: 7000, rating: 4.6, reviews: 41, image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=800&q=80", descriptionAr: "بتلر شخصي مدرب على أعلى المستويات الاحترافية.", descriptionEn: "Personal butler trained to the highest professional standards.", categoryId: "servants", subcategoryId: "male" },
+  { id: "ms9", nameAr: "عامل نظافة - إندونيسيا", nameEn: "Cleaning Worker - Indonesia", price: 3000, rating: 4.2, reviews: 145, image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=800&q=80", descriptionAr: "عامل نظافة متخصص للمنازل والفلل الكبيرة.", descriptionEn: "Cleaning specialist for large homes and villas.", categoryId: "servants", subcategoryId: "male" },
+  { id: "ms10", nameAr: "مساعد شخصي - كينيا", nameEn: "Personal Assistant - Kenya", price: 5000, rating: 4.5, reviews: 63, image: "https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=800&q=80", descriptionAr: "مساعد شخصي متعدد المهام بإجادة اللغة العربية.", descriptionEn: "Multi-tasking personal assistant with Arabic fluency.", categoryId: "servants", subcategoryId: "male" },
+
+  // ─── SERVANTS › FEMALE ────────────────────────────────────────────────────
+  { id: "fs1", nameAr: "خادمة منزلية - إثيوبيا", nameEn: "Domestic Worker - Ethiopia", price: 4000, rating: 4.6, reviews: 130, image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=800&q=80", descriptionAr: "خادمة منزلية ماهرة ومدربة على جميع أعمال المنزل.", descriptionEn: "Skilled domestic worker trained in all household duties.", categoryId: "servants", subcategoryId: "female" },
+  { id: "fs2", nameAr: "مربية أطفال - الفلبين", nameEn: "Nanny - Philippines", price: 5000, rating: 4.8, reviews: 190, image: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=800&q=80", descriptionAr: "مربية أطفال متخصصة بخبرة في التطوير المبكر.", descriptionEn: "Specialized nanny with early development expertise.", categoryId: "servants", subcategoryId: "female" },
+  { id: "fs3", nameAr: "طاهية خاصة - إندونيسيا", nameEn: "Private Cook - Indonesia", price: 5500, rating: 4.6, reviews: 95, image: "https://images.unsplash.com/photo-1567521464027-f127ff144326?w=800&q=80", descriptionAr: "طاهية تتقن المطبخ العربي والإندونيسي والعالمي.", descriptionEn: "Cook specializing in Arabic, Indonesian and international cuisine.", categoryId: "servants", subcategoryId: "female" },
+  { id: "fs4", nameAr: "عاملة منزلية - سريلانكا", nameEn: "Housekeeper - Sri Lanka", price: 3800, rating: 4.5, reviews: 160, image: "https://images.unsplash.com/photo-1547936284-aa93b4e3c25c?w=800&q=80", descriptionAr: "عاملة منزلية دؤوبة ونظيفة وأمينة.", descriptionEn: "Diligent, clean and trustworthy housekeeper.", categoryId: "servants", subcategoryId: "female" },
+  { id: "fs5", nameAr: "ممرضة خاصة - الهند", nameEn: "Private Nurse - India", price: 7500, rating: 4.9, reviews: 72, image: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=800&q=80", descriptionAr: "ممرضة مؤهلة للعناية بكبار السن والمرضى.", descriptionEn: "Qualified nurse for elderly and patient care.", categoryId: "servants", subcategoryId: "female" },
+  { id: "fs6", nameAr: "مساعدة شخصية - أوغندا", nameEn: "Personal Assistant - Uganda", price: 4500, rating: 4.4, reviews: 58, image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&q=80", descriptionAr: "مساعدة شخصية كفؤة لتنظيم الجداول والمهام.", descriptionEn: "Efficient personal assistant for schedule and task management.", categoryId: "servants", subcategoryId: "female" },
+  { id: "fs7", nameAr: "عاملة تنظيف - بنغلاديش", nameEn: "Cleaning Worker - Bangladesh", price: 3200, rating: 4.3, reviews: 180, image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=800&q=80", descriptionAr: "متخصصة في تنظيف الشقق والمكاتب الكبيرة.", descriptionEn: "Specialist in cleaning large apartments and offices.", categoryId: "servants", subcategoryId: "female" },
+  { id: "fs8", nameAr: "مدبرة منزل - كينيا", nameEn: "Home Manager - Kenya", price: 8000, rating: 4.7, reviews: 44, image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=800&q=80", descriptionAr: "مديرة منزل كاملة للإشراف على جميع الخدمات.", descriptionEn: "Full home manager overseeing all household services.", categoryId: "servants", subcategoryId: "female" },
+  { id: "fs9", nameAr: "طاهية الحلويات - نيبال", nameEn: "Pastry Chef - Nepal", price: 6000, rating: 4.6, reviews: 38, image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80", descriptionAr: "متخصصة في الحلويات الشرقية والغربية الفاخرة.", descriptionEn: "Specialist in Eastern and Western luxury pastries.", categoryId: "servants", subcategoryId: "female" },
+  { id: "fs10", nameAr: "خياطة ومصممة - إثيوبيا", nameEn: "Tailor & Designer - Ethiopia", price: 4200, rating: 4.5, reviews: 55, image: "https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=800&q=80", descriptionAr: "خياطة ماهرة تتقن الأزياء التقليدية والعصرية.", descriptionEn: "Skilled tailor mastering traditional and modern fashion.", categoryId: "servants", subcategoryId: "female" },
+
+  // ─── ANTIQUES ─────────────────────────────────────────────────────────────
+  { id: "an1", nameAr: "مزهرية صينية من القرن الثامن عشر", nameEn: "18th Century Chinese Vase", price: 95000, rating: 4.5, reviews: 15, image: "https://images.unsplash.com/photo-1600378952404-58356965d1dd?w=800&q=80", descriptionAr: "قطعة فنية نادرة بحالة ممتازة تناسب القصور.", descriptionEn: "Rare art piece in excellent condition fit for palaces.", categoryId: "antiques" },
+  { id: "an2", nameAr: "سجادة فارسية عتيقة", nameEn: "Antique Persian Rug", price: 45000, rating: 4.8, reviews: 22, image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80", descriptionAr: "سجادة فارسية حقيقية من القرن التاسع عشر.", descriptionEn: "Genuine Persian rug from the 19th century.", categoryId: "antiques" },
+  { id: "an3", nameAr: "خنجر عربي مرصع بالأحجار", nameEn: "Jeweled Arabian Dagger", price: 32000, rating: 4.7, reviews: 18, image: "https://images.unsplash.com/photo-1568714043086-a2e7e5d5e5a0?w=800&q=80", descriptionAr: "خنجر أصيل مطعم بالفضة والأحجار الكريمة.", descriptionEn: "Authentic dagger inlaid with silver and precious stones.", categoryId: "antiques" },
+  { id: "an4", nameAr: "برواز ذهبي لوحة فرنسية", nameEn: "French Painting Gold Frame", price: 28000, rating: 4.4, reviews: 9, image: "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=800&q=80", descriptionAr: "لوحة زيتية فرنسية من القرن التاسع عشر بإطار ذهبي.", descriptionEn: "French oil painting from the 19th century in golden frame.", categoryId: "antiques" },
+  { id: "an5", nameAr: "ساعة حائط أوروبية قديمة", nameEn: "Antique European Wall Clock", price: 18000, rating: 4.6, reviews: 12, image: "https://images.unsplash.com/photo-1563861826100-9cb868fdbe1c?w=800&q=80", descriptionAr: "ساعة حائط أوروبية أصيلة تعمل بالميكانيكا القديمة.", descriptionEn: "Authentic European wall clock with original mechanics.", categoryId: "antiques" },
+  { id: "an6", nameAr: "أوانٍ نحاسية عثمانية", nameEn: "Ottoman Copper Vessels Set", price: 12000, rating: 4.5, reviews: 20, image: "https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?w=800&q=80", descriptionAr: "طقم أواني نحاسية من العصر العثماني.", descriptionEn: "Copper vessel set from the Ottoman era.", categoryId: "antiques" },
+  { id: "an7", nameAr: "تمثال فرعوني أصيل", nameEn: "Authentic Pharaonic Statue", price: 150000, rating: 4.9, reviews: 7, image: "https://images.unsplash.com/photo-1543470373-e055b73a8f29?w=800&q=80", descriptionAr: "تمثال فرعوني نادر من عصر الرعامسة.", descriptionEn: "Rare pharaonic statue from the Ramesside era.", categoryId: "antiques" },
+  { id: "an8", nameAr: "مخطوطة إسلامية قرآنية", nameEn: "Islamic Quran Manuscript", price: 85000, rating: 5.0, reviews: 5, image: "https://images.unsplash.com/photo-1585776245991-cf89dd7fc73a?w=800&q=80", descriptionAr: "مخطوطة قرآنية نادرة من القرن الثاني عشر الهجري.", descriptionEn: "Rare Quran manuscript from the 12th century AH.", categoryId: "antiques" },
+  { id: "an9", nameAr: "خزف إيطالي قديم", nameEn: "Antique Italian Ceramic", price: 22000, rating: 4.5, reviews: 11, image: "https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=800&q=80", descriptionAr: "خزف إيطالي مزخرف من مدينة دريبيلات.", descriptionEn: "Decorated Italian ceramics from the Renaissance period.", categoryId: "antiques" },
+  { id: "an10", nameAr: "مرآة فيكتورية منحوتة", nameEn: "Victorian Carved Mirror", price: 35000, rating: 4.6, reviews: 14, image: "https://images.unsplash.com/photo-1581591524425-c7e0978865fc?w=800&q=80", descriptionAr: "مرآة فيكتورية ضخمة منحوتة يدوياً.", descriptionEn: "Large Victorian mirror with hand-carved frame.", categoryId: "antiques" },
+
+  // ─── CLOTHES ──────────────────────────────────────────────────────────────
+  { id: "cl1", nameAr: "فستان سهرة فاخر - جورجيو أرماني", nameEn: "Luxury Evening Gown - Giorgio Armani", price: 25000, rating: 4.8, reviews: 65, image: "https://images.unsplash.com/photo-1566160983750-f80e64ff47aa?w=800&q=80", descriptionAr: "فستان أنيق بتفاصيل يدوية راقية من أرماني.", descriptionEn: "Elegant gown with fine handmade details from Armani.", categoryId: "clothes" },
+  { id: "cl2", nameAr: "بدلة رجالية - هوجو بوس", nameEn: "Men's Suit - Hugo Boss", price: 18000, rating: 4.7, reviews: 92, image: "https://images.unsplash.com/photo-1594938298603-c8148f4851a5?w=800&q=80", descriptionAr: "بدلة رجالية كلاسيكية من الصوف الإيطالي.", descriptionEn: "Classic men's suit from Italian wool.", categoryId: "clothes" },
+  { id: "cl3", nameAr: "عباية مطرزة فاخرة", nameEn: "Luxury Embroidered Abaya", price: 8500, rating: 4.9, reviews: 180, image: "https://images.unsplash.com/photo-1617331721458-bd3bd3f9c7f8?w=800&q=80", descriptionAr: "عباية سوداء مطرزة بخيوط ذهبية فاخرة.", descriptionEn: "Black abaya embroidered with luxurious golden threads.", categoryId: "clothes" },
+  { id: "cl4", nameAr: "ثوب رجالي سعودي راقٍ", nameEn: "Premium Saudi Thobe", price: 4500, rating: 4.6, reviews: 250, image: "https://images.unsplash.com/photo-1489987707023-af0825ae1eeb?w=800&q=80", descriptionAr: "ثوب أبيض فاخر من القطن المصري الفاخر.", descriptionEn: "Luxury white thobe from premium Egyptian cotton.", categoryId: "clothes" },
+  { id: "cl5", nameAr: "جاكيت جلد - بوتيغا فينيتا", nameEn: "Leather Jacket - Bottega Veneta", price: 32000, rating: 4.7, reviews: 48, image: "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=800&q=80", descriptionAr: "جاكيت جلد حقيقي بخياطة إيطالية فائقة.", descriptionEn: "Genuine leather jacket with superior Italian stitching.", categoryId: "clothes" },
+  { id: "cl6", nameAr: "تي شيرت أوف وايت", nameEn: "Off-White T-Shirt", price: 3500, rating: 4.5, reviews: 320, image: "https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=800&q=80", descriptionAr: "تي شيرت عصري بتصميم أوف وايت المميز.", descriptionEn: "Modern T-shirt with Off-White's distinctive design.", categoryId: "clothes" },
+  { id: "cl7", nameAr: "جلابية مصرية مطرزة", nameEn: "Egyptian Embroidered Galabiya", price: 2800, rating: 4.6, reviews: 140, image: "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&q=80", descriptionAr: "جلابية مصرية تراثية بتطريز يدوي رائع.", descriptionEn: "Heritage Egyptian galabiya with beautiful hand embroidery.", categoryId: "clothes" },
+  { id: "cl8", nameAr: "كنزة فيرساتشي الصوفية", nameEn: "Versace Wool Sweater", price: 12000, rating: 4.6, reviews: 55, image: "https://images.unsplash.com/photo-1578587018452-892bacefd3f2?w=800&q=80", descriptionAr: "كنزة صوف إيطالية بشعار ميدوسا الأيقوني.", descriptionEn: "Italian wool sweater with iconic Medusa logo.", categoryId: "clothes" },
+  { id: "cl9", nameAr: "سروال جينز ليفايز 501", nameEn: "Levi's 501 Jeans", price: 1800, rating: 4.4, reviews: 640, image: "https://images.unsplash.com/photo-1542272604-787c3835535d?w=800&q=80", descriptionAr: "الكلاسيكية الأمريكية الخالدة من ليفايز.", descriptionEn: "Timeless American classic from Levi's.", categoryId: "clothes" },
+  { id: "cl10", nameAr: "قفطان مغربي فاخر", nameEn: "Luxury Moroccan Kaftan", price: 6500, rating: 4.8, reviews: 88, image: "https://images.unsplash.com/photo-1617331721458-bd3bd3f9c7f8?w=800&q=80", descriptionAr: "قفطان مغربي مطرز بالحرير والخيوط الذهبية.", descriptionEn: "Moroccan kaftan embroidered with silk and golden threads.", categoryId: "clothes" },
+
+  // ─── GROCERY ──────────────────────────────────────────────────────────────
+  { id: "gr1", nameAr: "سلة فواكه استوائية فاخرة", nameEn: "Luxury Tropical Fruit Basket", price: 350, rating: 4.6, reviews: 420, image: "https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=800&q=80", descriptionAr: "مجموعة منتقاة من الفواكه الاستوائية الطازجة.", descriptionEn: "Handpicked selection of fresh tropical fruits.", categoryId: "grocery" },
+  { id: "gr2", nameAr: "عسل مصري أصيل كيلو", nameEn: "Authentic Egyptian Honey 1kg", price: 650, rating: 4.9, reviews: 380, image: "https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=800&q=80", descriptionAr: "عسل طبيعي خام من منحل السيناء الأصيل.", descriptionEn: "Raw natural honey from authentic Sinai apiaries.", categoryId: "grocery" },
+  { id: "gr3", nameAr: "زيت زيتون يوناني إكسترا", nameEn: "Greek Extra Virgin Olive Oil", price: 450, rating: 4.8, reviews: 290, image: "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=800&q=80", descriptionAr: "زيت زيتون بكر ممتاز من الزيتون اليوناني.", descriptionEn: "Extra virgin olive oil from premium Greek olives.", categoryId: "grocery" },
+  { id: "gr4", nameAr: "تمور مدينة ملكية", nameEn: "Royal Madinah Dates Box", price: 280, rating: 4.9, reviews: 560, image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80", descriptionAr: "أجود أنواع تمور المدينة المنورة معبأة بعلبة فاخرة.", descriptionEn: "Finest Madinah dates packed in a luxury box.", categoryId: "grocery" },
+  { id: "gr5", nameAr: "قهوة عربية مختارة 500 غرام", nameEn: "Selected Arabic Coffee 500g", price: 185, rating: 4.7, reviews: 430, image: "https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=800&q=80", descriptionAr: "مزيج قهوة عربية بالهيل والزعفران.", descriptionEn: "Arabic coffee blend with cardamom and saffron.", categoryId: "grocery" },
+  { id: "gr6", nameAr: "شاي أحمر سيلاني ممتاز", nameEn: "Premium Ceylon Red Tea", price: 120, rating: 4.5, reviews: 320, image: "https://images.unsplash.com/photo-1562547256-2c5ee93b60b7?w=800&q=80", descriptionAr: "شاي أحمر سيلاني عالي الجودة.", descriptionEn: "High-quality Ceylon red tea.", categoryId: "grocery" },
+  { id: "gr7", nameAr: "زعفران إيراني أصيل 5 جرام", nameEn: "Authentic Iranian Saffron 5g", price: 850, rating: 4.9, reviews: 190, image: "https://images.unsplash.com/photo-1615485290382-441e4d049cb5?w=800&q=80", descriptionAr: "زعفران إيراني 100% طبيعي من كرمان.", descriptionEn: "100% natural Iranian saffron from Kerman.", categoryId: "grocery" },
+  { id: "gr8", nameAr: "جبن بارميزان إيطالي 500 غرام", nameEn: "Italian Parmesan Cheese 500g", price: 320, rating: 4.6, reviews: 145, image: "https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?w=800&q=80", descriptionAr: "جبن بارميزيانو ريجانو الأصيل من إيطاليا.", descriptionEn: "Authentic Parmigiano-Reggiano from Italy.", categoryId: "grocery" },
+  { id: "gr9", nameAr: "مكسرات فاخرة مشكلة كيلو", nameEn: "Premium Mixed Nuts 1kg", price: 420, rating: 4.7, reviews: 380, image: "https://images.unsplash.com/photo-1597362925123-77861d3fbac7?w=800&q=80", descriptionAr: "مزيج فاخر من المكسرات المحمصة الطازجة.", descriptionEn: "Luxury blend of fresh roasted nuts.", categoryId: "grocery" },
+  { id: "gr10", nameAr: "حليب عضوي فرنسي 12 لتر", nameEn: "French Organic Milk 12 Liters", price: 280, rating: 4.5, reviews: 210, image: "https://images.unsplash.com/photo-1550583724-b2692b85b150?w=800&q=80", descriptionAr: "حليب عضوي طازج من مزارع فرنسا المعتمدة.", descriptionEn: "Fresh organic milk from certified French farms.", categoryId: "grocery" },
+
+  // ─── WINE ─────────────────────────────────────────────────────────────────
+  { id: "wn1", nameAr: "نبيذ أحمر معتق شاتو 2010", nameEn: "Vintage Red Wine Chateau 2010", price: 3500, rating: 4.9, reviews: 210, image: "https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=800&q=80", descriptionAr: "نبيذ أحمر فاخر ذو مذاق غني ومعمر.", descriptionEn: "Premium red wine with rich aging taste.", categoryId: "wine" },
+  { id: "wn2", nameAr: "شمبانيا دوم بيريون 2015", nameEn: "Dom Pérignon Champagne 2015", price: 25000, rating: 5.0, reviews: 95, image: "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=800&q=80", descriptionAr: "الشمبانيا الأرقى في العالم من دار موت وشاندون.", descriptionEn: "World's finest champagne from Moët & Chandon.", categoryId: "wine" },
+  { id: "wn3", nameAr: "نبيذ أبيض شارودونيه", nameEn: "Chardonnay White Wine", price: 1800, rating: 4.6, reviews: 165, image: "https://images.unsplash.com/photo-1569919659476-f0852f6834b7?w=800&q=80", descriptionAr: "نبيذ أبيض جاف من كاليفورنيا.", descriptionEn: "Dry white wine from California.", categoryId: "wine" },
+  { id: "wn4", nameAr: "نبيذ روزيه بروفانس", nameEn: "Provence Rosé Wine", price: 2200, rating: 4.5, reviews: 140, image: "https://images.unsplash.com/photo-1587836374828-4dbafa94cf0e?w=800&q=80", descriptionAr: "نبيذ روزيه خفيف من منطقة بروفانس.", descriptionEn: "Light rosé wine from the Provence region.", categoryId: "wine" },
+  { id: "wn5", nameAr: "بوردو أحمر فاخر 2018", nameEn: "Grand Bordeaux Rouge 2018", price: 5500, rating: 4.8, reviews: 88, image: "https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?w=800&q=80", descriptionAr: "من أرقى بساتين البوردو الفرنسية.", descriptionEn: "From the finest vineyards of French Bordeaux.", categoryId: "wine" },
+  { id: "wn6", nameAr: "ويسكي سكوتلندي جلينليفيت", nameEn: "Glenlivet Scottish Whisky", price: 8500, rating: 4.7, reviews: 125, image: "https://images.unsplash.com/photo-1527281400683-1aae777175f8?w=800&q=80", descriptionAr: "ويسكي سكوتلندي عريق معتق 18 سنة.", descriptionEn: "Venerable Scottish whisky aged 18 years.", categoryId: "wine" },
+  { id: "wn7", nameAr: "شمبانيا مويت وشاندون", nameEn: "Moët & Chandon Brut", price: 6000, rating: 4.8, reviews: 190, image: "https://images.unsplash.com/photo-1544145945-f90425340c7e?w=800&q=80", descriptionAr: "الشمبانيا الكلاسيكية المفضلة في المناسبات.", descriptionEn: "Classic champagne preferred at celebrations.", categoryId: "wine" },
+  { id: "wn8", nameAr: "نبيذ إيطالي كيانتي كلاسيكو", nameEn: "Chianti Classico Italiano", price: 2800, rating: 4.6, reviews: 110, image: "https://images.unsplash.com/photo-1528823872057-9c018a7a7553?w=800&q=80", descriptionAr: "نبيذ توسكاني الأحمر الأصيل.", descriptionEn: "Authentic Tuscan red wine.", categoryId: "wine" },
+  { id: "wn9", nameAr: "نبيذ أرجنتيني مالبيك", nameEn: "Argentinian Malbec", price: 1500, rating: 4.4, reviews: 175, image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80", descriptionAr: "نبيذ مالبيك الأرجنتيني بطعم فريد.", descriptionEn: "Argentinian Malbec with unique taste.", categoryId: "wine" },
+  { id: "wn10", nameAr: "جعة بلجيكية حرفية", nameEn: "Belgian Craft Beer Set", price: 450, rating: 4.3, reviews: 290, image: "https://images.unsplash.com/photo-1535958636474-b021ee887b13?w=800&q=80", descriptionAr: "طقم جعة بلجيكية حرفية من أفضل المصانع.", descriptionEn: "Belgian craft beer set from top breweries.", categoryId: "wine" },
+
+  // ─── SERVANT TOOLS ────────────────────────────────────────────────────────
+  { id: "st1", nameAr: "مكنسة كهربائية ديسون V15", nameEn: "Dyson V15 Vacuum Cleaner", price: 7500, rating: 4.9, reviews: 320, image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80", descriptionAr: "أقوى مكنسة لاسلكية بتقنية الكشف الليزري.", descriptionEn: "Most powerful cordless vacuum with laser detection.", categoryId: "servant-tools" },
+  { id: "st2", nameAr: "غسالة ملابس سامسونج 10 كيلو", nameEn: "Samsung 10kg Washing Machine", price: 9500, rating: 4.7, reviews: 185, image: "https://images.unsplash.com/photo-1610557892470-55d9e80c0bce?w=800&q=80", descriptionAr: "غسالة ذكية بتقنية تحديد الحمولة التلقائي.", descriptionEn: "Smart washer with automatic load detection.", categoryId: "servant-tools" },
+  { id: "st3", nameAr: "مكواة بخار فيليبس", nameEn: "Philips Steam Iron", price: 850, rating: 4.5, reviews: 420, image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80", descriptionAr: "مكواة بخار قوية بسطح سيراميك.", descriptionEn: "Powerful steam iron with ceramic plate.", categoryId: "servant-tools" },
+  { id: "st4", nameAr: "روبوت تنظيف آيروبوت", nameEn: "iRobot Roomba Robot Cleaner", price: 6500, rating: 4.6, reviews: 240, image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80", descriptionAr: "روبوت تنظيف ذكي مع خرائط الغرف التلقائية.", descriptionEn: "Smart cleaning robot with automatic room mapping.", categoryId: "servant-tools" },
+  { id: "st5", nameAr: "طقم سكاكين ألمانية WMF", nameEn: "WMF German Knives Set", price: 3200, rating: 4.8, reviews: 160, image: "https://images.unsplash.com/photo-1593618998160-e34014e67546?w=800&q=80", descriptionAr: "طقم سكاكين مطبخ ألماني احترافي من الفولاذ.", descriptionEn: "Professional German kitchen knife set in steel.", categoryId: "servant-tools" },
+  { id: "st6", nameAr: "خلاط كيتشن إيد احترافي", nameEn: "KitchenAid Professional Mixer", price: 8000, rating: 4.9, reviews: 195, image: "https://images.unsplash.com/photo-1594026112284-02bb6f3352fe?w=800&q=80", descriptionAr: "خلاط احترافي بمرفقات متعددة للمطبخ.", descriptionEn: "Professional mixer with multiple attachments.", categoryId: "servant-tools" },
+  { id: "st7", nameAr: "مكنسة ميلي تنظيف البخار", nameEn: "Steam Mop Floor Cleaner", price: 1500, rating: 4.4, reviews: 280, image: "https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=800&q=80", descriptionAr: "ممسحة بخارية تعقم الأرضيات دون مواد كيماوية.", descriptionEn: "Steam mop that sanitizes floors without chemicals.", categoryId: "servant-tools" },
+  { id: "st8", nameAr: "طقم تنظيف منزلي شامل", nameEn: "Complete Home Cleaning Kit", price: 450, rating: 4.3, reviews: 360, image: "https://images.unsplash.com/photo-1527515637462-cff94aca208b?w=800&q=80", descriptionAr: "طقم أدوات تنظيف منزلي متكامل.", descriptionEn: "Complete set of home cleaning tools.", categoryId: "servant-tools" },
+  { id: "st9", nameAr: "فرن ميكرويف سامسونج", nameEn: "Samsung Microwave Oven", price: 2800, rating: 4.5, reviews: 215, image: "https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?w=800&q=80", descriptionAr: "ميكرويف ذكي مع شواية وحمل الهواء الساخن.", descriptionEn: "Smart microwave with grill and hot air convection.", categoryId: "servant-tools" },
+  { id: "st10", nameAr: "مضخة غسيل ضغط عالٍ", nameEn: "High-Pressure Washer", price: 4500, rating: 4.6, reviews: 130, image: "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=800&q=80", descriptionAr: "مضخة غسيل بضغط عالٍ لتنظيف السيارات والأفنية.", descriptionEn: "High-pressure washer for cars and yard cleaning.", categoryId: "servant-tools" },
 ];

@@ -1,8 +1,10 @@
 import { Route, Switch, Router as WouterRouter } from 'wouter';
 import { CartProvider } from './context/CartContext';
+import { SearchProvider } from './context/SearchContext';
 import { SplashScreen } from './components/SplashScreen';
 import { Header } from './components/Header';
 import { CartDrawer } from './components/CartDrawer';
+import { AISupportWidget } from './components/AISupportWidget';
 import { Home } from './pages/Home';
 import { CategoryPage } from './pages/CategoryPage';
 import { SubcategoryPage } from './pages/SubcategoryPage';
@@ -32,18 +34,21 @@ function Router() {
 
 function App() {
   return (
-    <CartProvider>
-      <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, '')}>
-        <div className="relative flex min-h-screen flex-col bg-background selection:bg-primary/20 selection:text-primary">
-          <SplashScreen />
-          <Header />
-          <main className="flex-1">
-            <Router />
-          </main>
-          <CartDrawer />
-        </div>
-      </WouterRouter>
-    </CartProvider>
+    <SearchProvider>
+      <CartProvider>
+        <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, '')}>
+          <div className="relative flex min-h-screen flex-col bg-background selection:bg-primary/20 selection:text-primary">
+            <SplashScreen />
+            <Header />
+            <main className="flex-1">
+              <Router />
+            </main>
+            <CartDrawer />
+            <AISupportWidget />
+          </div>
+        </WouterRouter>
+      </CartProvider>
+    </SearchProvider>
   );
 }
 

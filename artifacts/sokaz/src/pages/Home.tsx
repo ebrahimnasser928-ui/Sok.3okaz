@@ -2,11 +2,67 @@ import { products, categories } from '../data/products';
 import { ProductCard } from '../components/ProductCard';
 import { motion } from 'framer-motion';
 import { Link } from 'wouter';
-import { ArrowLeft } from 'lucide-react';
+import { ArrowLeft, Search } from 'lucide-react';
+import { useSearch } from '../context/SearchContext';
 
 export function Home() {
-  // Select some featured products
-  const featuredProducts = products.slice(0, 6);
+  const { searchQuery } = useSearch();
+
+  // Filter products by search query
+  const filteredProducts = searchQuery.trim()
+    ? products.filter(p =>
+        p.nameAr.includes(searchQuery) ||
+        p.nameEn.toLowerCase().includes(searchQuery.toLowerCase()) ||
+        p.descriptionAr.includes(searchQuery) ||
+        p.descriptionEn.toLowerCase().includes(searchQuery.toLowerCase()) ||
+        p.categoryId.toLowerCase().includes(searchQuery.toLowerCase())
+      )
+    : null;
+
+  const featuredProducts = products.slice(0, 8);
+
+  if (filteredProducts !== null) {
+    return (
+      <div className="min-h-screen bg-background pt-24 pb-24">
+        <div className="max-w-7xl mx-auto px-4">
+          <div className="flex items-center gap-3 mb-8" dir="rtl">
+            <Search className="w-5 h-5 text-primary" />
+            <div>
+              <h2 className="font-cairo font-bold text-2xl text-foreground">نتائج البحث عن: "{searchQuery}"</h2>
+              <p className="font-outfit text-muted-foreground mt-0.5">
+                {filteredProducts.length > 0
+                  ? `${filteredProducts.length} منتج`
+                  : 'لا توجد نتائج'}
+              </p>
+            </div>
+          </div>
+
+          {filteredProducts.length === 0 ? (
+            <div className="flex flex-col items-center justify-center py-24 text-center space-y-4">
+              <div className="w-20 h-20 rounded-full bg-muted flex items-center justify-center">
+                <Search className="w-8 h-8 text-muted-foreground" />
+              </div>
+              <h3 className="font-cairo font-bold text-xl text-foreground">لم يتم العثور على نتائج</h3>
+              <p className="font-outfit text-muted-foreground">جرب كلمات بحث مختلفة</p>
+            </div>
+          ) : (
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+              {filteredProducts.map((product, i) => (
+                <motion.div
+                  key={product.id}
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: i * 0.04 }}
+                >
+                  <ProductCard product={product} />
+                </motion.div>
+              ))}
+            </div>
+          )}
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="min-h-screen bg-background pt-20 pb-24">
@@ -41,7 +97,7 @@ export function Home() {
       {/* Featured Categories Quick Links */}
       <section className="max-w-7xl mx-auto px-4 -mt-12 relative z-20">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-          {categories.slice(0,4).map((cat, i) => (
+          {categories.slice(0, 4).map((cat, i) => (
             <Link key={cat.id} href={`/category/${cat.slug}`}>
               <motion.div 
                 initial={{ opacity: 0, y: 20 }}
