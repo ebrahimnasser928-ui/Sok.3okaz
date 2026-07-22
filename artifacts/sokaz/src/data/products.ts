@@ -2267,6 +2267,7 @@ const PINNED_IMAGES: Record<string, string> = {
   cs4:  '/casio-ga2100-casioak.jpg',   // Uploaded: Casio G-Shock GA-2100 CasiOak — steel analog blue dial WR50M
   cs5:  '/casio-gmb2100.webp',        // Uploaded: Casio G-Shock GM-B2100 — black quartz square dial rose gold
   cs9:  '/casio-wave-ceptor.jpg',    // Uploaded: Casio Wave Ceptor WVA — black digital illuminator 10yr battery
+  cs6:  '/casio-oceanus.jpg',       // Uploaded: Casio Oceanus OCW-S6000 — black diver bezel rubber strap WR200M
 };
 
 export const products: Product[] = _raw.map((p) => ({
