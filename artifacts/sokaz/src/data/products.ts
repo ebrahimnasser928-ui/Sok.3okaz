@@ -2285,7 +2285,8 @@ const PINNED_IMAGES: Record<string, string> = {
   gr1:  '/tropical-fruit-basket.jpg',  // Uploaded: Luxury Tropical Fruit Basket — wicker basket with mixed fruits & sunflowers
   sm8:  '/samsung-galaxy-a55.jpg',    // Uploaded: Samsung Galaxy A55 — black triple-camera rear angled view
   st5:  '/wmf-kitchen-knives.webp',  // Uploaded: WMF German Kitchen Knives Set — black block with full knife set
-  st1:  '/dyson-v15.jpg',           // Uploaded: Dyson V15 Detect Cordless — Philips bagless vacuum black & blue
+  st1:  '/dyson-v15.jpg',                   // Uploaded: Dyson V15 Detect Cordless — Philips bagless vacuum black & blue
+  st2:  '/samsung-washing-machine.webp',   // Uploaded: Samsung 10kg Washing Machine — dark front-loader in laundry room
   rx2:  '/rolex-daytona.jpg',              // Uploaded: Rolex Cosmograph Daytona — Datejust 41 green jubilee steel
   rx7:  '/rolex-oyster-perpetual.webp',   // Uploaded: Rolex Oyster Perpetual — rose gold ruby diamond bezel
   rx4:  '/rolex-gmt-master-ii.jpg',      // Uploaded: Rolex GMT-Master II — Datejust black diamond dial jubilee
