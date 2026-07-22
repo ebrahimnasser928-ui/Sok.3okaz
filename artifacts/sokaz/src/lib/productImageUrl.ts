@@ -36,102 +36,45 @@ const POOLS: Record<string, string[]> = {
     'photo-1458411458019-3f372bc4f0e7', // iPhone on wood surface
   ],
 
-  // ── Headphones — over-ear / TWS / studio product shots ───────────────────
+  // ── Headphones — exact URLs from mandatory list ───────────────────────────
   headphones: [
-    'photo-1505740420928-5e560c06d30e', // Classic over-ear on white (iconic)
-    'photo-1618366712010-f4ae9c647dcb', // Sony WH-style on surface
-    'photo-1546435770-a3e736854e8e',    // Bose-style ANC on minimal bg
-    'photo-1484704849700-f032a568e944', // Premium headphones product shot
-    'photo-1590658268037-6bf12165a8df', // TWS earbuds in charging case
-    'photo-1583394838336-acd977736f90', // JBL-style TWS on surface
-    'photo-1524678606370-a47ad25cb82a', // Luxury over-ear headset
-    'photo-1545127398-14699f92334b',    // Marshall-style retro headphones
-    'photo-1508193638397-1c4234db14d8', // Professional office headset
-    'photo-1484704849700-f032a568e944', // Studio headphones flat-lay
+    'photo-1505740420928-5e560c06d30e', // Item 1 (mandated)
+    'photo-1484704849700-f032a568e944', // Item 2 (mandated)
+    'photo-1546435770-a3e426bf472b',    // Item 3 (mandated)
   ],
 
-  // ── Smartwatches — digital watch face / wrist hardware ───────────────────
+  // ── Smartwatches — exact watch URLs from mandatory list ───────────────────
   smartwatches: [
-    'photo-1579586337278-3befd40fd17a', // Round smartwatch product shot
-    'photo-1551816230-ef5deaed4a26',    // Apple Watch face on table
-    'photo-1617625802912-cde586faf749', // Slim smartwatch AMOLED face
-    'photo-1508685096489-7aacd43bd3b1', // Health-sensor smartwatch
-    'photo-1622017911841-393419c85f79', // Round minimal smartwatch
-    'photo-1616348436168-de43ad0db179', // Fitness tracker product
-    'photo-1434494878577-86c23bcb06b9', // Rugged titanium smartwatch
-    'photo-1575311373937-040b8e1fd5b6', // GPS sport watch
-    'photo-1524592094714-0f0654e20314', // Classic analog-digital hybrid
-    'photo-1523275335684-37898b6baf30', // Watch on wooden surface
+    'photo-1523275335684-37898b6baf30', // Rolex 1 (mandated)
+    'photo-1522335789203-aabd1fc54bc9', // Rolex 2 (mandated)
+    'photo-1547996160-81dfa63595aa',    // Patek Philippe (mandated)
+    'photo-1524805444758-089113d48a6d', // Casio (mandated)
   ],
 
-  // ── Makeup — cosmetics flat-lay / product studio shots (NO model shots) ──
+  // ── Makeup — exact URL from mandatory list ────────────────────────────────
   makeup: [
-    'photo-1596462502278-27bfdc403348', // Luxury cosmetics flat-lay (iconic)
-    'photo-1522335155562-b9e38e6d1945', // Makeup brushes and palette
-    'photo-1631214524020-3c69171ec1f1', // Eyeshadow palette luxury
-    'photo-1512207736890-6ffed8a84e8d', // Open eyeshadow palette colors
-    'photo-1599305090598-fe179d501227', // Rose-gold makeup kit
-    'photo-1571781926291-c477ebfd024b', // Lipsticks arranged product shot
-    'photo-1567721913486-6585f069b332', // Brow and contour products
-    'photo-1616683693504-3ea7e9ad6fec', // Foundation bottles cosmetics
-    'photo-1594938298603-c8148f4851a5', // Translucent powder and products
-    'photo-1571578107-823dbc432f8c', // Lipstick tubes display
+    'photo-1586495777744-4413f21062fa', // Makeup 1 (mandated)
   ],
 
-  // ── Bags — luxury handbag product shots (NO people) ──────────────────────
+  // ── Bags — exact URL from mandatory list ──────────────────────────────────
   bags: [
-    'photo-1548036328-c9fa89d128fa',    // LV monogram tote (iconic)
-    'photo-1584917865442-de89df76afd3', // Chanel quilted flap bag
-    'photo-1584916201218-f4242ceb4809', // Gucci structured leather
-    'photo-1566150905458-1bf1fc113f0d', // Cross-hatch leather bag
-    'photo-1590874103328-eac38a683ce7', // Structured cannage handbag
-    'photo-1553062407-98eeb64c6a62',    // Soft pillow leather shoulder
-    'photo-1575032617751-6ddec2089882', // Saffiano tote with logo
-    'photo-1559563458-527698bf5295',    // Colorful structured shoulder bag
-    'photo-1524505914880-e61b70cccff9', // Checked pattern leather
-    'photo-1566174053879-31528523f8ae', // Studded leather evening bag
+    'photo-1584917865442-de89df76afd3', // Bags 1 (mandated)
   ],
 
-  // ── Rolex — luxury mechanical watch product shots ─────────────────────────
+  // ── Rolex — exact URLs from mandatory list ────────────────────────────────
   rolex: [
-    'photo-1622434641406-a158123450f9', // Green dial dive watch (Submariner)
-    'photo-1587836374828-4dbafa94cf0e', // Chronograph tachymeter bezel
-    'photo-1543073326-3c44c2f5c9e3',    // Fluted bezel dress watch
-    'photo-1547996160-81dfa63595aa',    // White dial expedition watch
-    'photo-1604242692760-2f7b0c26856d', // Minimalist three-hand watch
-    'photo-1548171916-c8fd6d4f1adb',    // Black dial pilot watch
-    'photo-1509941943102-10c232535736', // Gold presidential watch
-    'photo-1526045612212-70caf35c14df', // Anti-magnetic science watch
-    'photo-1522312346375-d1a52e2b99b3', // Dive watch dark background
-    'photo-1524592094714-0f0654e20314', // Traveler watch ceramic bezel
+    'photo-1523275335684-37898b6baf30', // Rolex 1 (mandated)
+    'photo-1522335789203-aabd1fc54bc9', // Rolex 2 (mandated)
   ],
 
-  // ── Patek Philippe — fine watchmaking product shots ───────────────────────
+  // ── Patek Philippe — exact URL from mandatory list ────────────────────────
   patek: [
-    'photo-1524805444758-089113d48a6d', // Fine watch product shot
-    'photo-1511370235399-934b08f75e46', // Elegant dress watch white dial
-    'photo-1543373072-a3c9b94d05ad',    // Aquanaut-style sport watch
-    'photo-1582738411706-bfc8e691d1c2', // Rectangular elegant case
-    'photo-1617369120004-4d71e2e9b531', // Women's diamond-set watch
-    'photo-1509941943102-10c232535736', // Grand complication gold
-    'photo-1611085583191-a3b181a88578', // Elliptical gold case watch
-    'photo-1523275335684-37898b6baf30', // Classic watch on surface
-    'photo-1547996160-81dfa63595aa',    // Fine mechanical watch dial
-    'photo-1522312346375-d1a52e2b99b3', // Luxury watch dark background
+    'photo-1547996160-81dfa63595aa',    // Patek Philippe (mandated)
   ],
 
-  // ── Casio — digital / sport / vintage watch product shots ─────────────────
+  // ── Casio — exact URL from mandatory list ─────────────────────────────────
   casio: [
-    'photo-1509048191080-d2984bad6ae5', // G-Shock square digital (iconic)
-    'photo-1548171916-c8fd6d4f1adb',    // Sport chronograph watch
-    'photo-1504707748692-419802cf939d', // Outdoor multi-sensor watch
-    'photo-1517336714731-489689fd1ca8', // Slim octagonal CasiOak
-    'photo-1559056199-641a0ac8b55e',    // Metal bezel G-Shock
-    'photo-1526045612212-70caf35c14df', // Ultra-thin titanium watch
-    'photo-1543470373-e055b73a8f29',    // Retro digital stainless watch
-    'photo-1582174566060-fd8c0c47b3e7', // Radio-controlled watch
-    'photo-1539874754764-5a96559165b0', // Simple analog stainless
-    'photo-1523275335684-37898b6baf30', // Watch on wooden surface
+    'photo-1524805444758-089113d48a6d', // Casio (mandated)
   ],
 
   // ── Servants (male) — professional uniform / hospitality service shots ────
@@ -162,74 +105,32 @@ const POOLS: Record<string, string[]> = {
     'photo-1573496359142-b8d87734a5a2', // Female professional
   ],
 
-  // ── Antiques — museum / collector piece shots ─────────────────────────────
+  // ── Antiques — exact URL from mandatory list ──────────────────────────────
   antiques: [
-    'photo-1600378952404-58356965d1dd', // Antique vase (iconic)
-    'photo-1558618666-fcd25c85cd64',    // Persian rug antique
-    'photo-1555618254-6d3c966e5b1a',    // Jeweled Arabian dagger
-    'photo-1579783902614-a3fb3927b6a5', // Classical oil painting in frame
-    'photo-1563861826100-9cb868fdbe1c', // Ornate vintage clock
-    'photo-1533090481720-856c6e3c1fdc', // Hand-engraved copper vessels
-    'photo-1543470373-e055b73a8f29',    // Ancient figurine / statue
-    'photo-1585776245991-cf89dd7fc73a', // Illuminated manuscript detail
-    'photo-1565193566173-7a0ee3dbe261', // Italian Majolica ceramic
-    'photo-1581591524425-c7e0978865fc', // Victorian ornate mirror
+    'photo-1513519245088-0e12902e5a38', // Antiques 1 (mandated)
   ],
 
-  // ── Clothes — garment flat-lay / hanging shots (NO people) ───────────────
+  // ── Clothes — exact URL from mandatory list ───────────────────────────────
   clothes: [
-    'photo-1489987707023-af0825ae1eeb', // Clothing flat-lay (iconic)
-    'photo-1566160983750-f80e64ff47aa', // Elegant gown on hanger
-    'photo-1617331721458-bd3bd3f9c7f8', // Black abaya with embroidery
-    'photo-1551488831-00ddcb6c6bd3',    // Leather jacket on hanger
-    'photo-1503341504253-dff4815485f1', // White tee flat-lay
-    'photo-1583743814966-8936f5b7be1a', // Embroidered fabric garment
-    'photo-1578587018452-892bacefd3f2', // Luxury knitwear sweater
-    'photo-1542272604-787c3835535d',    // Classic denim jeans flat-lay
-    'photo-1558769132-cb1aea458c5e',    // Traditional fabric / kaftan
-    'photo-1594938298603-c8148f4851a5', // Formal suit garment
+    'photo-1521572267360-ee0c2909d518', // Clothing (mandated)
   ],
 
-  // ── Grocery — food / produce / packaged goods shots ──────────────────────
+  // ── Grocery — exact URL from mandatory list ───────────────────────────────
   grocery: [
-    'photo-1542838132-92c53300491e',    // Fresh produce market (iconic)
-    'photo-1610832958506-aa56368176cf', // Tropical fruits flat-lay
-    'photo-1587049352846-4a222e784d38', // Honey jar with wooden dipper
-    'photo-1474979266404-7eaacbcd87c5', // Olive oil bottle with olives
-    'photo-1572444378551-cec78c604bc3', // Dates in gift box
-    'photo-1447933601403-0c6688de566e', // Coffee beans close-up
-    'photo-1562547256-2c5ee93b60b7',    // Tea leaves packaging
-    'photo-1615485290382-441e4d049cb5', // Saffron threads product
-    'photo-1486297678162-eb2a19b0a32d', // Aged parmesan wedge
-    'photo-1597362925123-77861d3fbac7', // Assorted nuts bowl
+    'photo-1542838132-92c53300491e',    // Groceries (mandated)
   ],
 
-  // ── Wine — bottle / glass product shots ──────────────────────────────────
+  // ── Wine / Beverages — exact URL from mandatory list ─────────────────────
   wine: [
-    'photo-1506377247377-2a5b3b417ebb', // Wine bottle on surface (iconic)
-    'photo-1553361371-9b22f78e8b1d',    // Red wine bottle on wood
-    'photo-1544145945-f90425340c7e',    // Champagne bottle in ice
-    'photo-1569919659476-f0852f6834b7', // White wine bottle neutral bg
-    'photo-1527281400683-1aae777175f8', // Scotch whisky bottle
-    'photo-1558618047-3c8c76ca7d13',    // Moët gold champagne bottle
-    'photo-1528823872057-9c018a7a7553', // Chianti in terracotta
-    'photo-1535958636474-b021ee887b13', // Craft beer bottles artisan
-    'photo-1559056199-641a0ac8b55e',    // Deep red wine bottle
-    'photo-1544145945-f90425340c7e',    // Celebration champagne
+    'photo-1510812431401-41d2bd2722f3', // Beverages (mandated)
   ],
 
-  // ── Servant Tools — appliances / cleaning gear product shots ─────────────
+  // ── Servant Tools — exact URLs from mandatory list ────────────────────────
   'servant-tools': [
-    'photo-1527515637462-cff94aca208b', // Cleaning products organised
-    'photo-1610557892470-55d9e80c0bce', // Front-loading washing machine
-    'photo-1527515673510-8aa78ce21f9b', // Steam iron on board
-    'photo-1627384113710-424c9181ebbb', // Robot vacuum on floor
-    'photo-1593618998160-e34014e67546', // Kitchen knife block set
-    'photo-1594026112284-02bb6f3352fe', // KitchenAid stand mixer
-    'photo-1584820927498-cfe5211fd8bf', // Steam mop floor sanitiser
-    'photo-1585776245991-cf89dd7fc73a', // Pressure washer unit
-    'photo-1574269909862-7e1d70bb8078', // Microwave oven front
-    'photo-1558618666-fcd25c85cd64',    // Dyson cordless vacuum
+    'photo-1584622650111-993a426fbf0a', // Cleaning Supplies & Buckets (mandated)
+    'photo-1558317374-067fb5f30001',    // Vacuum Cleaner / Appliances (mandated)
+    'photo-1574966739982-137759b20757', // Aprons & Uniform Tools (mandated)
+    'photo-1528740561666-dc2479dc08ab', // Housekeeping Utensils (mandated)
   ],
 };
 
