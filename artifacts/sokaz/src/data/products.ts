@@ -1,3 +1,5 @@
+import { buildProductImageUrl } from '../lib/productImageUrl';
+
 export interface Category {
   id: string;
   slug: string;
@@ -2220,9 +2222,13 @@ const servantTools: Product[] = [
 ];
 
 // ─────────────────────────────────────────────────────────────────────────────
-// EXPORT
+// EXPORT — images are assigned PROGRAMMATICALLY here, overriding every
+// hardcoded URL in the arrays above.  The `buildProductImageUrl` helper
+// uses source.unsplash.com with precise, portrait-excluding keyword strings
+// and a stable `sig=productId` fingerprint so each product always resolves
+// to the same image from the keyword pool (consistent across page reloads).
 // ─────────────────────────────────────────────────────────────────────────────
-export const products: Product[] = [
+const _raw: Product[] = [
   ...smartphones,
   ...headphones,
   ...smartwatches,
@@ -2239,3 +2245,8 @@ export const products: Product[] = [
   ...wine,
   ...servantTools,
 ];
+
+export const products: Product[] = _raw.map((p) => ({
+  ...p,
+  image: buildProductImageUrl(p.id, p.subcategoryId, p.categoryId),
+}));
