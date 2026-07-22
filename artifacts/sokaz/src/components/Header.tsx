@@ -6,6 +6,8 @@ import { useSearch } from '../context/SearchContext';
 import { CategoryDrawer } from './CategoryDrawer';
 import { products } from '../data/products';
 
+import { Play } from 'lucide-react';
+
 export function Header() {
   const { itemCount, setIsCartOpen } = useCart();
   const { searchQuery, setSearchQuery, searchHistory, addToHistory, clearHistory } = useSearch();
@@ -88,6 +90,13 @@ export function Header() {
               <Home className="w-4 h-4" />
               <span>الرئيسية</span>
             </button>
+            <Link
+              href="/video"
+              className="hidden sm:flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-primary text-primary-foreground hover:bg-primary/90 transition-colors font-cairo text-sm font-semibold"
+            >
+              <Play className="w-4 h-4" />
+              <span>إعلان تسويقي</span>
+            </Link>
           </div>
 
           {/* Center: Search Bar */}

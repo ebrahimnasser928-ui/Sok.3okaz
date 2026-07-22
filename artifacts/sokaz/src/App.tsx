@@ -1,4 +1,4 @@
-import { Route, Switch, Router as WouterRouter } from 'wouter';
+import { Route, Switch, Router as WouterRouter, useLocation } from 'wouter';
 import { CartProvider } from './context/CartContext';
 import { SearchProvider } from './context/SearchContext';
 import { SplashScreen } from './components/SplashScreen';
@@ -8,6 +8,7 @@ import { AISupportWidget } from './components/AISupportWidget';
 import { Home } from './pages/Home';
 import { CategoryPage } from './pages/CategoryPage';
 import { SubcategoryPage } from './pages/SubcategoryPage';
+import VideoTemplate from './components/video/VideoTemplate';
 
 function NotFound() {
   return (
@@ -25,6 +26,7 @@ function Router() {
   return (
     <Switch>
       <Route path="/" component={Home} />
+      <Route path="/video" component={VideoTemplate} />
       <Route path="/category/:slug" component={CategoryPage} />
       <Route path="/category/:slug/:sub" component={SubcategoryPage} />
       <Route component={NotFound} />
@@ -37,19 +39,39 @@ function App() {
     <SearchProvider>
       <CartProvider>
         <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, '')}>
-          <div className="relative flex min-h-screen flex-col bg-background selection:bg-primary/20 selection:text-primary">
-            <SplashScreen />
-            <Header />
-            <main className="flex-1">
-              <Router />
-            </main>
-            <CartDrawer />
-            <AISupportWidget />
-          </div>
+          <AppInner />
         </WouterRouter>
       </CartProvider>
     </SearchProvider>
   );
 }
+
+function AppInner() {
+  const [location] = useLocation();
+  const isVideo = location === '/video';
+
+  if (isVideo) {
+    return (
+      <div className="relative flex min-h-screen flex-col bg-background selection:bg-primary/20 selection:text-primary">
+        <main className="flex-1">
+          <Router />
+        </main>
+      </div>
+    );
+  }
+
+  return (
+    <div className="relative flex min-h-screen flex-col bg-background selection:bg-primary/20 selection:text-primary">
+      <SplashScreen />
+      <Header />
+      <main className="flex-1">
+        <Router />
+      </main>
+      <CartDrawer />
+      <AISupportWidget />
+    </div>
+  );
+}
+
 
 export default App;
